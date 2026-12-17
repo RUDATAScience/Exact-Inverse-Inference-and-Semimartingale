@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"  standalone="no"?>
+<svg 
+ width="1320" height="816"
+ viewBox="0 0 1320 816"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 6.0 patchlevel 0 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="1320" height="816" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5' stroke='currentColor'/>
+	<path id='gpPt0' stroke-width='0.242' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.242' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.242' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.242' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.242' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.242' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.242' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.242' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,763.20 L1296.92,763.20  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,763.20 L74.73,763.20 M1296.92,763.20 L1288.67,763.20  '/>	<g transform="translate(58.79,766.78)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 0.1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,691.89 L70.60,691.89 M1296.92,691.89 L1292.80,691.89 M66.48,650.17 L70.60,650.17 M1296.92,650.17 L1292.80,650.17
+		M66.48,620.57 L70.60,620.57 M1296.92,620.57 L1292.80,620.57 M66.48,597.62 L70.60,597.62 M1296.92,597.62 L1292.80,597.62
+		M66.48,578.86 L70.60,578.86 M1296.92,578.86 L1292.80,578.86 M66.48,563.00 L70.60,563.00 M1296.92,563.00 L1292.80,563.00
+		M66.48,549.26 L70.60,549.26 M1296.92,549.26 L1292.80,549.26 M66.48,537.14 L70.60,537.14 M1296.92,537.14 L1292.80,537.14
+		 '/></g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,526.30 L1296.92,526.30  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,526.30 L74.73,526.30 M1296.92,526.30 L1288.67,526.30  '/>	<g transform="translate(58.79,529.88)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,454.99 L70.60,454.99 M1296.92,454.99 L1292.80,454.99 M66.48,413.27 L70.60,413.27 M1296.92,413.27 L1292.80,413.27
+		M66.48,383.68 L70.60,383.68 M1296.92,383.68 L1292.80,383.68 M66.48,360.72 L70.60,360.72 M1296.92,360.72 L1292.80,360.72
+		M66.48,341.96 L70.60,341.96 M1296.92,341.96 L1292.80,341.96 M66.48,326.10 L70.60,326.10 M1296.92,326.10 L1292.80,326.10
+		M66.48,312.36 L70.60,312.36 M1296.92,312.36 L1292.80,312.36 M66.48,300.25 L70.60,300.25 M1296.92,300.25 L1292.80,300.25
+		 '/></g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,289.41 L1296.92,289.41  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,289.41 L74.73,289.41 M1296.92,289.41 L1288.67,289.41  '/>	<g transform="translate(58.79,292.99)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 10</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,218.09 L70.60,218.09 M1296.92,218.09 L1292.80,218.09 M66.48,176.38 L70.60,176.38 M1296.92,176.38 L1292.80,176.38
+		M66.48,146.78 L70.60,146.78 M1296.92,146.78 L1292.80,146.78 M66.48,123.82 L70.60,123.82 M1296.92,123.82 L1292.80,123.82
+		M66.48,105.07 L70.60,105.07 M1296.92,105.07 L1292.80,105.07 M66.48,89.21 L70.60,89.21 M1296.92,89.21 L1292.80,89.21
+		M66.48,75.47 L70.60,75.47 M1296.92,75.47 L1292.80,75.47 M66.48,63.35 L70.60,63.35 M1296.92,63.35 L1292.80,63.35
+		 '/></g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,52.51 L1296.92,52.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,52.51 L74.73,52.51 M1296.92,52.51 L1288.67,52.51  '/>	<g transform="translate(58.79,56.09)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M152.51,763.20 L152.51,759.08 M152.51,52.51 L152.51,56.63 M250.30,763.20 L250.30,759.08 M250.30,52.51 L250.30,56.63
+		M319.68,763.20 L319.68,759.08 M319.68,52.51 L319.68,56.63 M373.50,763.20 L373.50,759.08 M373.50,52.51 L373.50,56.63
+		M417.48,763.20 L417.48,759.08 M417.48,52.51 L417.48,56.63 M454.66,763.20 L454.66,759.08 M454.66,52.51 L454.66,56.63
+		M486.86,763.20 L486.86,759.08 M486.86,52.51 L486.86,56.63 M515.27,763.20 L515.27,759.08 M515.27,52.51 L515.27,56.63
+		 '/></g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M540.68,763.20 L540.68,52.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M540.68,763.20 L540.68,754.95 M540.68,52.51 L540.68,60.76  '/>	<g transform="translate(540.68,783.28)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M707.86,763.20 L707.86,759.08 M707.86,52.51 L707.86,56.63 M805.65,763.20 L805.65,759.08 M805.65,52.51 L805.65,56.63
+		M875.04,763.20 L875.04,759.08 M875.04,52.51 L875.04,56.63 M928.86,763.20 L928.86,759.08 M928.86,52.51 L928.86,56.63
+		M972.83,763.20 L972.83,759.08 M972.83,52.51 L972.83,56.63 M1010.01,763.20 L1010.01,759.08 M1010.01,52.51 L1010.01,56.63
+		M1042.21,763.20 L1042.21,759.08 M1042.21,52.51 L1042.21,56.63 M1070.62,763.20 L1070.62,759.08 M1070.62,52.51 L1070.62,56.63
+		 '/></g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1096.03,763.20 L1096.03,52.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1096.03,763.20 L1096.03,754.95 M1096.03,52.51 L1096.03,60.76  '/>	<g transform="translate(1096.03,783.28)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" > 1000</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1263.21,763.20 L1263.21,759.08 M1263.21,52.51 L1263.21,56.63  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,52.51 L66.48,763.20 L1296.92,763.20 L1296.92,52.51 L66.48,52.51 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.17,180.76 L74.17,60.76 L397.42,60.76 L397.42,180.76 L74.17,180.76 Z  '/></g>
+	<g id="gnuplot_plot_1" ><title>D1: Binom-Sparse (Linear Drift O(n u))</title>
+<g fill="none" color="white" stroke="black" stroke-width="2.40" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.40" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(217,  43,  43)'  d='M98.69,520.77 L265.86,448.94 L433.04,350.93 L600.22,309.44 L767.40,283.96 L934.58,160.49 L1101.75,74.49 L1268.93,59.96
+		 '/>	<use xlink:href='#gpPt6' transform='translate(98.69,520.77) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(265.86,448.94) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(433.04,350.93) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(600.22,309.44) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(767.40,283.96) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(934.58,160.49) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(1101.75,74.49) scale(4.74)' color='rgb(217,  43,  43)'/>
+	<use xlink:href='#gpPt6' transform='translate(1268.93,59.96) scale(4.74)' color='rgb(217,  43,  43)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>D2: Binom-Sym (Martingale O(sqrt(n) u))</title>
+<g fill="none" color="white" stroke="rgb(217,  43,  43)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 31, 119, 180)'  d='M98.69,533.50 L265.86,472.61 L433.04,446.32 L600.22,414.35 L767.40,381.40 L934.58,340.97 L1101.75,289.95 L1268.93,234.11
+		 '/>	<use xlink:href='#gpPt4' transform='translate(98.69,533.50) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(265.86,472.61) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(433.04,446.32) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(600.22,414.35) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(767.40,381.40) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(934.58,340.97) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(1101.75,289.95) scale(4.33)' color='rgb( 31, 119, 180)'/>
+	<use xlink:href='#gpPt4' transform='translate(1268.93,234.11) scale(4.33)' color='rgb( 31, 119, 180)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>D3: HighSkew+HighKurt</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(230, 126,  34)'  d='M98.69,518.44 L265.86,487.76 L433.04,454.91 L600.22,420.68 L767.40,385.70 L934.58,349.90 L1101.75,314.46 L1268.93,280.10
+		 '/>	<use xlink:href='#gpPt8' transform='translate(98.69,518.44) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(265.86,487.76) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(433.04,454.91) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(600.22,420.68) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(767.40,385.70) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(934.58,349.90) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(1101.75,314.46) scale(4.74)' color='rgb(230, 126,  34)'/>
+	<use xlink:href='#gpPt8' transform='translate(1268.93,280.10) scale(4.74)' color='rgb(230, 126,  34)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_4" ><title>D4: HighKurt-Sym</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(142,  68, 173)'  d='M98.69,521.45 L265.86,488.44 L433.04,454.03 L600.22,418.98 L767.40,383.70 L934.58,347.78 L1101.75,311.97 L1268.93,276.93
+		 '/>	<use xlink:href='#gpPt10' transform='translate(98.69,521.45) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(265.86,488.44) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(433.04,454.03) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(600.22,418.98) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(767.40,383.70) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(934.58,347.78) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(1101.75,311.97) scale(4.74)' color='rgb(142,  68, 173)'/>
+	<use xlink:href='#gpPt10' transform='translate(1268.93,276.93) scale(4.74)' color='rgb(142,  68, 173)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_5" ><title>D5: LowSkew+LowKurt</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 22, 160, 133)'  d='M98.69,518.35 L265.86,486.09 L433.04,451.68 L600.22,415.89 L767.40,380.86 L934.58,344.61 L1101.75,309.34 L1268.93,262.06
+		 '/>	<use xlink:href='#gpPt12' transform='translate(98.69,518.35) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(265.86,486.09) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(433.04,451.68) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(600.22,415.89) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(767.40,380.86) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(934.58,344.61) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(1101.75,309.34) scale(4.74)' color='rgb( 22, 160, 133)'/>
+	<use xlink:href='#gpPt12' transform='translate(1268.93,262.06) scale(4.74)' color='rgb( 22, 160, 133)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_6" ><title>D6: Normal</title>
+<g fill="none" color="white" stroke="rgb( 22, 160, 133)" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 44,  62,  80)'  d='M98.69,522.27 L265.86,489.78 L433.04,455.47 L600.22,420.43 L767.40,384.97 L934.58,350.09 L1101.75,313.99 L1268.93,278.61
+		 '/>	<use xlink:href='#gpPt3' transform='translate(98.69,522.27) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(265.86,489.78) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(433.04,455.47) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(600.22,420.43) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(767.40,384.97) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(934.58,350.09) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(1101.75,313.99) scale(4.33)' color='rgb( 44,  62,  80)'/>
+	<use xlink:href='#gpPt3' transform='translate(1268.93,278.61) scale(4.33)' color='rgb( 44,  62,  80)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_7" ><title>Reference Slope alpha = 0.5 (sqrt(n))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 17,  17,  17)' stroke-dasharray='5.5,8.8'  d='M98.69,491.69 L265.86,456.03 L433.04,420.37 L600.22,384.72 L767.40,349.06 L934.58,313.40 L1101.75,277.75 L1268.93,242.09
+		 '/></g>
+	</g>
+	<g id="gnuplot_plot_8" ><title>Reference Slope alpha = 1.0 (Linear n)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(192,  57,  43)' stroke-dasharray='8.8,4.4,2.2,4.4'  d='M98.69,601.82 L265.86,530.50 L433.04,459.19 L600.22,387.88 L767.40,316.56 L934.58,245.25 L1101.75,173.94 L1268.93,102.63
+		 '/></g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '74.17,180.76 397.42,180.76 397.42,60.76 74.17,60.76 '/>
+	</g>
+<g fill="none" color="white" stroke="white" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M74.17,180.76 L74.17,60.76 L397.42,60.76 L397.42,180.76 L74.17,180.76 Z  '/></g>
+	<g id="gnuplot_plot_1" ><title>D1: Binom-Sparse (Linear Drift O(n u))</title>
+<g fill="none" color="white" stroke="black" stroke-width="2.40" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.40" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,71.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D1: Binom-Sparse (Linear Drift O(n u))</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.40" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(217,  43,  43)'  d='M354.17,68.26 L390.42,68.26  '/>	<use xlink:href='#gpPt6' transform='translate(372.29,68.26) scale(4.74)' color='rgb(217,  43,  43)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>D2: Binom-Sym (Martingale O(sqrt(n) u))</title>
+<g fill="none" color="white" stroke="rgb(217,  43,  43)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,86.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D2: Binom-Sym (Martingale O(sqrt(n) u))</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 31, 119, 180)'  d='M354.17,83.26 L390.42,83.26  '/>	<use xlink:href='#gpPt4' transform='translate(372.29,83.26) scale(4.33)' color='rgb( 31, 119, 180)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>D3: HighSkew+HighKurt</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,101.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D3: HighSkew+HighKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(230, 126,  34)'  d='M354.17,98.26 L390.42,98.26  '/>	<use xlink:href='#gpPt8' transform='translate(372.29,98.26) scale(4.74)' color='rgb(230, 126,  34)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_4" ><title>D4: HighKurt-Sym</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,116.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D4: HighKurt-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(142,  68, 173)'  d='M354.17,113.26 L390.42,113.26  '/>	<use xlink:href='#gpPt10' transform='translate(372.29,113.26) scale(4.74)' color='rgb(142,  68, 173)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_5" ><title>D5: LowSkew+LowKurt</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,131.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D5: LowSkew+LowKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 22, 160, 133)'  d='M354.17,128.26 L390.42,128.26  '/>	<use xlink:href='#gpPt12' transform='translate(372.29,128.26) scale(4.74)' color='rgb( 22, 160, 133)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_6" ><title>D6: Normal</title>
+<g fill="none" color="white" stroke="rgb( 22, 160, 133)" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,146.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >D6: Normal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 44,  62,  80)'  d='M354.17,143.26 L390.42,143.26  '/>	<use xlink:href='#gpPt3' transform='translate(372.29,143.26) scale(4.33)' color='rgb( 44,  62,  80)'/>
+</g>
+	</g>
+	<g id="gnuplot_plot_7" ><title>Reference Slope alpha = 0.5 (sqrt(n))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,161.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Reference Slope alpha = 0.5 (sqrt(n))</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 17,  17,  17)' stroke-dasharray='5.5,8.8'  d='M354.17,158.26 L390.42,158.26  '/></g>
+	</g>
+	<g id="gnuplot_plot_8" ><title>Reference Slope alpha = 1.0 (Linear n)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(347.17,176.51)" stroke="none" fill="black" font-family="Sans" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Reference Slope alpha = 1.0 (Linear n)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(192,  57,  43)' stroke-dasharray='8.8,4.4,2.2,4.4'  d='M354.17,173.26 L390.42,173.26  '/></g>
+	</g>
+<g fill="none" color="white" stroke="rgb(192,  57,  43)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,52.51 L66.48,763.20 L1296.92,763.20 L1296.92,52.51 L66.48,52.51 Z  '/>	<g transform="translate(17.58,407.86) rotate(270.00)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Normalized Relative RMSE / u (Log Scale)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(681.70,808.03)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Summation Operation Count n (Log Scale)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(681.70,28.99)" stroke="none" fill="black" font-family="Sans" font-size="13.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Theorem 2 </tspan><tspan font-family="Sans"  fill="none"> </tspan><tspan font-family="Sans" >Lemma 3: Semimartingale Rounding Error Scaling — O(sqrt(n) u) Diffusion vs O(n u) Drift</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+

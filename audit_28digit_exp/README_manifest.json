@@ -1,0 +1,59 @@
+{
+  "archive_created_at_epoch": 1797461975.4267545,
+  "directory": "audit_28digit_exp",
+  "csv_files": [
+    "00_randomized_parameters.csv",
+    "01_phase_transition_rational_var.csv",
+    "02_phase_transition_compound_vs_float64.csv",
+    "03_phase_transition_algebraic_z.csv",
+    "04_exp1_distribution_thresholds.csv",
+    "05_exp2_multiscale_trials_100_to_1M.csv",
+    "05b_exp2_multiscale_rmse_wide.csv",
+    "05c_exp2_multiscale_drift_wide.csv",
+    "06_exp2_n_scaling_semimartingale.csv",
+    "06b_exp2_n_scaling_rmse_wide.csv",
+    "06c_exp2_n_scaling_drift_wide.csv",
+    "06d_exp2_scaling_exponents.csv",
+    "07_exp2_fourier_sawtooth_drift.csv",
+    "08_exp3_stopping_time_margin_curve.csv",
+    "08b_exp3_stopping_prob_wide.csv",
+    "09_exp3_stopping_multiscale_100_to_1M.csv",
+    "09b_exp3_stopping_multiscale_wide.csv",
+    "10_master_6dist_comparison_summary.csv"
+  ],
+  "gnuplot_scripts": [
+    "fig01_phase_transition_rational_algebraic_png.gp",
+    "fig01_phase_transition_rational_algebraic_svg.gp",
+    "fig02_compound_pure_vs_float64_collapse_png.gp",
+    "fig02_compound_pure_vs_float64_collapse_svg.gp",
+    "fig03_multiscale_100_to_1M_convergence_png.gp",
+    "fig03_multiscale_100_to_1M_convergence_svg.gp",
+    "fig04_semimartingale_n_scaling_loglog_png.gp",
+    "fig04_semimartingale_n_scaling_loglog_svg.gp",
+    "fig05_fourier_sawtooth_drift_verification_png.gp",
+    "fig05_fourier_sawtooth_drift_verification_svg.gp",
+    "fig06_stopping_time_topology_collapse_png.gp",
+    "fig06_stopping_time_topology_collapse_svg.gp",
+    "fig07_master_6dist_comparison_dashboard_png.gp",
+    "fig07_master_6dist_comparison_dashboard_svg.gp"
+  ],
+  "plot_files": [
+    "fig01_phase_transition_rational_algebraic.png",
+    "fig01_phase_transition_rational_algebraic.svg",
+    "fig02_compound_pure_vs_float64_collapse.png",
+    "fig02_compound_pure_vs_float64_collapse.svg",
+    "fig03_multiscale_100_to_1M_convergence.png",
+    "fig03_multiscale_100_to_1M_convergence.svg",
+    "fig04_semimartingale_n_scaling_loglog.png",
+    "fig04_semimartingale_n_scaling_loglog.svg",
+    "fig05_fourier_sawtooth_drift_verification.png",
+    "fig05_fourier_sawtooth_drift_verification.svg",
+    "fig06_stopping_time_topology_collapse.png",
+    "fig06_stopping_time_topology_collapse.svg",
+    "fig07_master_6dist_comparison_dashboard.png",
+    "fig07_master_6dist_comparison_dashboard.svg"
+  ],
+  "awk_oracle": [
+    "oracle_bigint28.awk"
+  ]
+}

@@ -1,0 +1,7 @@
+dist_num,dist_id,short_name,dist_label,theo_skewness,theo_excess_kurtosis,emp_skewness,emp_excess_kurtosis,emp_p50_var_digits,emp_p95_var_digits,emp_p95_alg_z_digits,emp_p95_compound_pure_digits,max_compound_float64_rec_pct,alpha_rmse_slope,abs_drift_u32_1M,rmse_u32_1M,f64_bias_u64,collapse_pct_g6_1M,collapse_pct_g8_1M,collapse_pct_g12_1M,cond_mean_tau_g8,p_safe_digits_margin1e6
+1,D1_BIN_SPARSE,Binom-Sparse,Binomial (Sparse Minority),0.513,0.2636,0.7318,0.5113,11,12,13,23,4.938,0.9507,0.4869,10.544,-12.894,59.537,52.2984,7.7253,104.46,8.248
+2,D2_BIN_SYM,Binom-Sym,Binomial (Near-Symmetric),-0.0009,-0.0195,-0.1089,-0.0952,12,14,14,99,0.021,0.5606,0.3772,4.0894,0.5979,6.7707,1.1723,0.0101,119.96,8.121
+3,D3_HIGH_SKEW_KURT,HighSkewKurt,High-Skew & High-Kurtosis (Lognormal-Lattice),9.5163,413.5269,24.2273,2637.6587,21,23,27,99,0.0,0.4816,0.019,3.9223,-0.0192,6.1714,1.2001,0.0423,117.51,8.312
+4,D4_HIGH_KURT_SYM,HighKurt-Sym,High-Kurtosis Symmetric (Student-t Lattice),0.0,8.4216,-0.3516,2.3947,19,21,25,99,0.0,0.4921,0.0039,3.999,-0.0047,5.815,0.7655,0.0032,120.17,8.108
+5,D5_LOW_SKEW_KURT,LowSkewKurt,Low-Skew & Low-Kurtosis (Platykurtic Beta),0.012,-1.3745,0.0157,-1.3747,19,22,25,99,0.0,0.5065,0.004,4.111,-0.2965,6.8048,1.0621,0.0081,121.6,8.16
+6,D6_NORMAL,Normal,Normal Distribution (Gaussian Lattice),0.0,0.0,0.2924,-0.1306,19,21,24,99,0.0,0.4902,0.005,3.9499,-0.0453,5.3856,0.6795,0.0017,120.96,8.11

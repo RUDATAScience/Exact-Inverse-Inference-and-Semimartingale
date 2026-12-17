@@ -1,0 +1,7 @@
+dist_id,dist_label,valid_trials,median_Q_red_var,theo_p_star_var_median,emp_p50_var,emp_p95_var,emp_p100_var,emp_p50_alg_z,emp_p95_alg_z,median_Q_red_compound,emp_p95_compound_pure,max_rec_compound_float64_pct
+D1_BIN_SPARSE,Binomial (Sparse Minority),4800,5640000.0,10.16,11,12,13,10,13,34203713576.0,23,4.938
+D2_BIN_SYM,Binomial (Near-Symmetric),4800,4512000.0,10.965,12,14,14,12,14,1148297091343553.5,99,0.021
+D3_HIGH_SKEW_KURT,High-Skew & High-Kurtosis (Lognormal-Lattice),4800,2256000000.0,19.728,21,23,24,24,27,2.9318515531176465e+23,99,0.0
+D4_HIGH_KURT_SYM,High-Kurtosis Symmetric (Student-t Lattice),4800,1804800000.0,18.317,19,21,23,21,25,1.5272443323208033e+24,99,0.0
+D5_LOW_SKEW_KURT,Low-Skew & Low-Kurtosis (Platykurtic Beta),4800,2256000000.0,18.628,19,22,22,22,25,1.093451661353097e+22,99,0.0
+D6_NORMAL,Normal Distribution (Gaussian Lattice),4800,1762500000.0,17.956,19,21,22,21,24,2.1897735474266757e+23,99,0.0
