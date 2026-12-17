@@ -1,0 +1,413 @@
+{
+  "suite_name": "Solution Suite S1-S4 (28-Digit Exact Recovery & Semimartingale Audit)",
+  "created_at_epoch": 1797502059.696,
+  "summary": {
+    "master_entropy_seed_hex": "0x489cc57548b3aeae",
+    "n_distributions": 6,
+    "n_strata_per_dist": 16,
+    "grand_means_across_6_distributions": {
+      "mean_theo_skewness": 1.9668,
+      "median_theo_excess_kurtosis": 88.9146,
+      "S1_before_naive_cf_pct": 57.7171,
+      "S1_before_falselock_pct": 42.2829,
+      "S1_after_tube_theory_pct": 99.9985,
+      "S1_after_tube_falselock_pct": 0.0015,
+      "S1_after_dualprobe_pct": 98.7727,
+      "S1_tube_mcse_pct": 0.0001,
+      "S2_median_Q_red": 13336367276318.084,
+      "S2_before_scalar_f64_K1_pct": 0.0,
+      "S2_after_lll_f64_K4_pct": 84.1667,
+      "S2_after_lll_f64_K8_pct": 100.0,
+      "S2_after_lll_f64_K12_pct": 100.0,
+      "S2_K8_mcse_pct": 0.0,
+      "S3_before_tfidf_naive_rat_p16_pct": 0.0,
+      "S3_after_tfidf_logsieve_p16_pct": 100.0,
+      "S3_tfidf_mcse_pct": 0.0,
+      "S3_umap_f64_1step_newton_pct": 100.0,
+      "S3_umap_f32_2step_newton_pct": 100.0,
+      "S3_umap_f32_3step_newton_pct": 100.0,
+      "S4_before_naive_collapse_pct": 6.5827,
+      "S4_stoch_sr_collapse_pct": 7.1945,
+      "S4_after_split_twosum_collapse_pct": 0.0,
+      "S4_before_naive_inv28_pct": 13.3997,
+      "S4_twosum_in32_inv28_pct": 33.2471,
+      "S4_stoch_sr_inv28_pct": 14.6401,
+      "S4_after_split_twosum_inv28_pct": 100.0,
+      "S4_posix_awk_inv28_pct": 100.0
+    }
+  },
+  "counts": {
+    "csv_files": 23,
+    "gnuplot_scripts": 14,
+    "plot_files": 14,
+    "awk_files": 1,
+    "python_modules": 2
+  },
+  "artifacts": [
+    {
+      "relative_path": "awk/oracle_S1_S4_transcendental28.awk",
+      "category": "awk",
+      "size_bytes": 14100,
+      "sha256": "7bd794a770ba427bc731ff1aeb48d7a021bb2c2f21879e7b2a8cd8aff101c227"
+    },
+    {
+      "relative_path": "config/suite_config.json",
+      "category": "config",
+      "size_bytes": 41947,
+      "sha256": "fc706e94fccfb80f291cf52788d43c944f87ba72bfc13a4ba7067e6c48cb4ce6"
+    },
+    {
+      "relative_path": "csv/00_S1_S4_randomized_parameters.csv",
+      "category": "csv",
+      "size_bytes": 17918,
+      "sha256": "ce5f1f654e227b16e7d320e2519df22f440dc800166fc54ae2e05e52d57e0451",
+      "csv_rows": 96
+    },
+    {
+      "relative_path": "csv/01_S1_dirty_pipeline_sweep.csv",
+      "category": "csv",
+      "size_bytes": 4517,
+      "sha256": "7744749a11d8c8a042e2c49809307eed3c5bc1498c8ae5e8ca6db91045b524ec",
+      "csv_rows": 42
+    },
+    {
+      "relative_path": "csv/01b_S1_dist_comparison_shift2e4.csv",
+      "category": "csv",
+      "size_bytes": 927,
+      "sha256": "fff20d78e3bf429781cbec1a5cf5dd639f60968d2d7dcbf900f44f407f0b2306",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "csv/01c_S1_dirty_pipeline_wide.csv",
+      "category": "csv",
+      "size_bytes": 1432,
+      "sha256": "e41ecc9089e1af8cf7ae1e32840591adc9f299ba22da6074e62b9b8b6a192242",
+      "csv_rows": 7
+    },
+    {
+      "relative_path": "csv/02_S1_multiscale_100_to_1M.csv",
+      "category": "csv",
+      "size_bytes": 3018,
+      "sha256": "9a5655cdafa71d0fda2b8cfff29772ab1cd4822e215fea14abaff24e3ef84dcb",
+      "csv_rows": 30
+    },
+    {
+      "relative_path": "csv/02b_S1_multiscale_recovery_wide.csv",
+      "category": "csv",
+      "size_bytes": 947,
+      "sha256": "d91511f6e422159af556e222bcb37826553b045481e15fd795dcf16c8b674ade",
+      "csv_rows": 5
+    },
+    {
+      "relative_path": "csv/02c_S1_multiscale_falselock_wide.csv",
+      "category": "csv",
+      "size_bytes": 616,
+      "sha256": "dc2e1c5f175810c8406c5029261a707c6edaf01b5139b08e56780e93ad83b525",
+      "csv_rows": 5
+    },
+    {
+      "relative_path": "csv/02d_S1_multiscale_mcse_wide.csv",
+      "category": "csv",
+      "size_bytes": 252,
+      "sha256": "e8454ea8d024ae9beea741210dadc8f06abd86748524557e0e2f2a79228837bc",
+      "csv_rows": 5
+    },
+    {
+      "relative_path": "csv/03_S2_float64_vector_lll_long.csv",
+      "category": "csv",
+      "size_bytes": 1983,
+      "sha256": "1653ebcb544bae8c9656907c17c04b0026c1e214e4d7bb34fd88e87c9a2f420a",
+      "csv_rows": 30
+    },
+    {
+      "relative_path": "csv/03b_S2_float64_vector_lll_wide.csv",
+      "category": "csv",
+      "size_bytes": 784,
+      "sha256": "9e191a9f15e44d7fb865dc8b2dec584bdcce2b7227904d6e5260a803dcd1d8ae",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "csv/03c_S2_p_by_K_phase_surface.csv",
+      "category": "csv",
+      "size_bytes": 8786,
+      "sha256": "2a88dba39ffbf7a88aecedb23820a5885b427354f28fbee6720b31f49fbd9f18",
+      "csv_rows": 216
+    },
+    {
+      "relative_path": "csv/03d_S2_K_axis_float64_wide.csv",
+      "category": "csv",
+      "size_bytes": 266,
+      "sha256": "c3d67667782399d4ca42874d3f59eda73e2c51e09eecb349cde339e80f6acd4c",
+      "csv_rows": 5
+    },
+    {
+      "relative_path": "csv/03e_S2_p_sweep_by_K_wide.csv",
+      "category": "csv",
+      "size_bytes": 1592,
+      "sha256": "5cb767a6de572a714de0dd5ef0530b32db2299d80581ee0217b494d525d12f86",
+      "csv_rows": 9
+    },
+    {
+      "relative_path": "csv/04_S3_transcendental_tfidf_sieve.csv",
+      "category": "csv",
+      "size_bytes": 2311,
+      "sha256": "c137fdfd9881088fa7e90c5a23f2435ebd97b44522d3dd18a32e8f32551e1836",
+      "csv_rows": 42
+    },
+    {
+      "relative_path": "csv/04b_S3_umap_defect_newton.csv",
+      "category": "csv",
+      "size_bytes": 2298,
+      "sha256": "a3aa21e4fb91cc6b27643c65bdd53148da45ed9806078b8f23e0d8f58fb4fc15",
+      "csv_rows": 36
+    },
+    {
+      "relative_path": "csv/04c_S3_tfidf_sieve_wide.csv",
+      "category": "csv",
+      "size_bytes": 402,
+      "sha256": "2175803c96b677369c6e9d7ef4bab3150b971aece12849b4f5c888f5413ded45",
+      "csv_rows": 7
+    },
+    {
+      "relative_path": "csv/04d_S3_umap_defect_wide.csv",
+      "category": "csv",
+      "size_bytes": 1163,
+      "sha256": "54316d050120894e2254c60814bd843b8653d99f2f08e8f6dbbcf1464f52456d",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "csv/05_S4_pareto_multiscale_100_to_1M.csv",
+      "category": "csv",
+      "size_bytes": 24547,
+      "sha256": "5835965bea2a77613704873d1b977b1b95f37309c6685cf105893ba79878aecb",
+      "csv_rows": 180
+    },
+    {
+      "relative_path": "csv/05b_S4_pareto_1M_long.csv",
+      "category": "csv",
+      "size_bytes": 5181,
+      "sha256": "5cea825bb3fb916c3b16d50fa5ce44a92516ae452be86b41e80c18bb934d044b",
+      "csv_rows": 36
+    },
+    {
+      "relative_path": "csv/05c_S4_pareto_1M_wide.csv",
+      "category": "csv",
+      "size_bytes": 1389,
+      "sha256": "a4885b9a3f692104d6df91731fb4f92b38caf74abcc18413e9734f3cc3c7caaf",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "csv/05d_S4_multiscale_selected_wide.csv",
+      "category": "csv",
+      "size_bytes": 1698,
+      "sha256": "10e7b394198af2b151f47610bc6114bee8e6eb74a268dd0240a8de8ca0ea5d50",
+      "csv_rows": 5
+    },
+    {
+      "relative_path": "csv/06_master_S1_S4_6dist_synthesis.csv",
+      "category": "csv",
+      "size_bytes": 1092,
+      "sha256": "daee2d01d79b72ea56e90dd075fb2381790c7fa77a11420689be1362935e56ac",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "csv/07_final_S1_S4_before_after_audit.csv",
+      "category": "csv",
+      "size_bytes": 1964,
+      "sha256": "618f1cc659e0c32d372eb838acf6c99d8fe537b7b4c2db378bc77f9c388fb415",
+      "csv_rows": 6
+    },
+    {
+      "relative_path": "gp/sfig01_S1_dirty_pipeline_tube_cf_png.gp",
+      "category": "gp",
+      "size_bytes": 2807,
+      "sha256": "2358862352ee271f1f904aa77e71679b31f4c1609b71291e6b970d3e7f13b219"
+    },
+    {
+      "relative_path": "gp/sfig01_S1_dirty_pipeline_tube_cf_svg.gp",
+      "category": "gp",
+      "size_bytes": 2831,
+      "sha256": "fe77c4cca04e4a26c151ac031c11ef3301303dae3495ed8d0f42d45c34e91927"
+    },
+    {
+      "relative_path": "gp/sfig02_S1_multiscale_100_to_1M_convergence_png.gp",
+      "category": "gp",
+      "size_bytes": 3387,
+      "sha256": "f9efd06af45c7768fc2a9291724fcbcf5d46952b8374b60ca053a3c3208343e6"
+    },
+    {
+      "relative_path": "gp/sfig02_S1_multiscale_100_to_1M_convergence_svg.gp",
+      "category": "gp",
+      "size_bytes": 3411,
+      "sha256": "269d2466259a0d340b6eb9e9a56917cdabce2c6a33d6e4ff078d422db3892ab1"
+    },
+    {
+      "relative_path": "gp/sfig03_S2_vector_lll_breaking_float64_barrier_png.gp",
+      "category": "gp",
+      "size_bytes": 2777,
+      "sha256": "912b64d59eb267f21b8e7c2a375c1ba575cc7874a4a95efb5238d8e3dc5bee4c"
+    },
+    {
+      "relative_path": "gp/sfig03_S2_vector_lll_breaking_float64_barrier_svg.gp",
+      "category": "gp",
+      "size_bytes": 2801,
+      "sha256": "3e386c091dc8500d6fd0f6953d8cca9798f22b65c548cfc9204f7e1a6c98d103"
+    },
+    {
+      "relative_path": "gp/sfig04_S3_transcendental_tfidf_and_umap_newton_png.gp",
+      "category": "gp",
+      "size_bytes": 2770,
+      "sha256": "84a47ff0e1e7834106b1b1344282857a50ae058ba013faf8c97c861af6d07587"
+    },
+    {
+      "relative_path": "gp/sfig04_S3_transcendental_tfidf_and_umap_newton_svg.gp",
+      "category": "gp",
+      "size_bytes": 2794,
+      "sha256": "399cd9b868e69ab34568f8497ea49d895623872824ebbcdc33209404eabe0789"
+    },
+    {
+      "relative_path": "gp/sfig05_S4_pareto_1M_forward_vs_inverse_png.gp",
+      "category": "gp",
+      "size_bytes": 2555,
+      "sha256": "923f1235c09d57c5e3f5e85358906086fecc6aebe0fed3f7941935d4b410312b"
+    },
+    {
+      "relative_path": "gp/sfig05_S4_pareto_1M_forward_vs_inverse_svg.gp",
+      "category": "gp",
+      "size_bytes": 2579,
+      "sha256": "acde07de31f040f99be9f170b20691e7b3d2c314d39613bd222af2facfb649b6"
+    },
+    {
+      "relative_path": "gp/sfig06_S4_multiscale_100_to_1M_stability_png.gp",
+      "category": "gp",
+      "size_bytes": 2278,
+      "sha256": "a56fa76145fe88f7bb7cb312b11acf84e7e94889e6b2d60e2203afbc4c15e689"
+    },
+    {
+      "relative_path": "gp/sfig06_S4_multiscale_100_to_1M_stability_svg.gp",
+      "category": "gp",
+      "size_bytes": 2302,
+      "sha256": "1c7134dbd22cf811220ca07e6e1ac9bb9a23580d2ad3f002620973c68d982e5c"
+    },
+    {
+      "relative_path": "gp/sfig07_master_S1_S4_6dist_dashboard_png.gp",
+      "category": "gp",
+      "size_bytes": 3331,
+      "sha256": "9a8d5d58a0d9b7d0f24e07ed100e598c1ae3ca2f430c93d8b9965c2ee77c2d85"
+    },
+    {
+      "relative_path": "gp/sfig07_master_S1_S4_6dist_dashboard_svg.gp",
+      "category": "gp",
+      "size_bytes": 3355,
+      "sha256": "ed4383019249f6d0591b5158b6ac70af5cd51d91809c554cc2983eee889359ac"
+    },
+    {
+      "relative_path": "plots/sfig01_S1_dirty_pipeline_tube_cf.png",
+      "category": "plots",
+      "size_bytes": 116710,
+      "sha256": "7a3e6c0604caa6a6cb991453d29ca71afdfc8bac383a17ab9ba4c65daecda816"
+    },
+    {
+      "relative_path": "plots/sfig01_S1_dirty_pipeline_tube_cf.svg",
+      "category": "plots",
+      "size_bytes": 63418,
+      "sha256": "b2825dfb182602160e7de4082246f625cf5fa237474327ad7f508d0a31432862"
+    },
+    {
+      "relative_path": "plots/sfig02_S1_multiscale_100_to_1M_convergence.png",
+      "category": "plots",
+      "size_bytes": 86327,
+      "sha256": "1cb5d19d8806a42402324575f8599fbe1ed9cc3ae415b9df8a74ff4a6c84b38d"
+    },
+    {
+      "relative_path": "plots/sfig02_S1_multiscale_100_to_1M_convergence.svg",
+      "category": "plots",
+      "size_bytes": 82723,
+      "sha256": "41b7f3106dddc8bbd2eff797d576452376e63c8cd89937efdc701fa108db4291"
+    },
+    {
+      "relative_path": "plots/sfig03_S2_vector_lll_breaking_float64_barrier.png",
+      "category": "plots",
+      "size_bytes": 146750,
+      "sha256": "4d0b129e2bd487a0f0abec290aacdb3381e387b338f06e6cbaf14e21e4f4dfe6"
+    },
+    {
+      "relative_path": "plots/sfig03_S2_vector_lll_breaking_float64_barrier.svg",
+      "category": "plots",
+      "size_bytes": 60669,
+      "sha256": "3804ad7b06d0f9c5ee0b5f0760047d4c7794d81608257c7da6c9edfbfdc9aa3d"
+    },
+    {
+      "relative_path": "plots/sfig04_S3_transcendental_tfidf_and_umap_newton.png",
+      "category": "plots",
+      "size_bytes": 143141,
+      "sha256": "672a0e0336fd6aa52c102c4e5fa65811e847a1ac192067831044d40bfd54951b"
+    },
+    {
+      "relative_path": "plots/sfig04_S3_transcendental_tfidf_and_umap_newton.svg",
+      "category": "plots",
+      "size_bytes": 58681,
+      "sha256": "f0ea34ea20857c87207c3134bcb0be0f65d146bbf5fe16cac91704866e16d87c"
+    },
+    {
+      "relative_path": "plots/sfig05_S4_pareto_1M_forward_vs_inverse.png",
+      "category": "plots",
+      "size_bytes": 77567,
+      "sha256": "e5ddb578872982e4727e98d985651ed198279447f96ca92f46d7deddfafd4aeb"
+    },
+    {
+      "relative_path": "plots/sfig05_S4_pareto_1M_forward_vs_inverse.svg",
+      "category": "plots",
+      "size_bytes": 65365,
+      "sha256": "df88541bf7e50ea64b880fccff50b10bf73b010cabdad436ce8b253d0c2287d1"
+    },
+    {
+      "relative_path": "plots/sfig06_S4_multiscale_100_to_1M_stability.png",
+      "category": "plots",
+      "size_bytes": 72014,
+      "sha256": "000abe178326dcfadb32cd3b9f437c792c72237ae965cb3f41fd0843ee6d32af"
+    },
+    {
+      "relative_path": "plots/sfig06_S4_multiscale_100_to_1M_stability.svg",
+      "category": "plots",
+      "size_bytes": 53130,
+      "sha256": "cd8bc41a4184a07d07446871b17d72af7b28c11acc0bdcc08c0f665a8e8bd092"
+    },
+    {
+      "relative_path": "plots/sfig07_master_S1_S4_6dist_dashboard.png",
+      "category": "plots",
+      "size_bytes": 116857,
+      "sha256": "19a6921d3c923da81ff7325836028aa477a206b00bbc64ca33015959378b5a8c"
+    },
+    {
+      "relative_path": "plots/sfig07_master_S1_S4_6dist_dashboard.svg",
+      "category": "plots",
+      "size_bytes": 104622,
+      "sha256": "e8f5443dc28a377449d5eca139f980d8f0cf9a4c4b4ced988bedbef1b22e8862"
+    },
+    {
+      "relative_path": "py/__pycache__/suite_sampler.cpython-313.pyc",
+      "category": "__pycache__",
+      "size_bytes": 2556,
+      "sha256": "bf885e4b78e70c27794714238170076177e28c622874c96c9457727d1df56ae9"
+    },
+    {
+      "relative_path": "py/__pycache__/suite_solvers.cpython-313.pyc",
+      "category": "__pycache__",
+      "size_bytes": 16508,
+      "sha256": "28e96d2f692c4dec3fac95291f40d4634e54dcedd62f846ce7ad64084f1f3d67"
+    },
+    {
+      "relative_path": "py/suite_sampler.py",
+      "category": "py",
+      "size_bytes": 1202,
+      "sha256": "214ed17dea33444d6261a6512da8d6212e17d1b460c7f3533ed77f05bc77eb28"
+    },
+    {
+      "relative_path": "py/suite_solvers.py",
+      "category": "py",
+      "size_bytes": 11978,
+      "sha256": "a1467663f893e40814cc4efa23fdd5d77f77cea62c816b2dab204614ad312d33"
+    }
+  ]
+}

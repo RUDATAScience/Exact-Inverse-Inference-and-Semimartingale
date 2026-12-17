@@ -1,0 +1,1333 @@
+<?xml version="1.0" encoding="utf-8"  standalone="no"?>
+<svg 
+ width="1752" height="1128"
+ viewBox="0 0 1752 1128"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 6.0 patchlevel 0 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="1752" height="1128" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5' stroke='currentColor'/>
+	<path id='gpPt0' stroke-width='0.242' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.242' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.242' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.242' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.242' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.242' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.242' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.242' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(876.00,21.05)" stroke="none" fill="black" font-family="Sans" font-size="14.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Master Synthesis Across 6 Distributions: Before vs After Solutions S1, S2, S3, and S4</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,534.12 L852.92,534.12  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,534.12 L74.73,534.12 M852.92,534.12 L844.67,534.12  '/>	<g transform="translate(58.79,537.70)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,453.49 L852.92,453.49  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,453.49 L74.73,453.49 M852.92,453.49 L844.67,453.49  '/>	<g transform="translate(58.79,457.07)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,372.86 L852.92,372.86  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,372.86 L74.73,372.86 M852.92,372.86 L844.67,372.86  '/>	<g transform="translate(58.79,376.44)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 40</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,292.24 L852.92,292.24  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,292.24 L74.73,292.24 M852.92,292.24 L844.67,292.24  '/>	<g transform="translate(58.79,295.82)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,211.61 L852.92,211.61  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,211.61 L74.73,211.61 M852.92,211.61 L844.67,211.61  '/>	<g transform="translate(58.79,215.19)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 80</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,130.98 L852.92,130.98  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,130.98 L74.73,130.98 M852.92,130.98 L844.67,130.98  '/>	<g transform="translate(58.79,134.56)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M118.91,534.12 L118.91,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M118.91,534.12 L118.91,525.87 M118.91,70.51 L118.91,78.76  '/>	<g transform="translate(118.06,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sparse</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M243.74,534.12 L243.74,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M243.74,534.12 L243.74,525.87 M243.74,70.51 L243.74,78.76  '/>	<g transform="translate(242.89,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M368.57,534.12 L368.57,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M368.57,534.12 L368.57,525.87 M368.57,70.51 L368.57,78.76  '/>	<g transform="translate(367.72,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M493.40,534.12 L493.40,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M493.40,534.12 L493.40,525.87 M493.40,70.51 L493.40,78.76  '/>	<g transform="translate(492.55,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighKurt-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M618.24,534.12 L618.24,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M618.24,534.12 L618.24,525.87 M618.24,70.51 L618.24,78.76  '/>	<g transform="translate(617.39,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >LowSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M743.07,534.12 L743.07,114.76 M743.07,78.76 L743.07,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M743.07,534.12 L743.07,525.87 M743.07,70.51 L743.07,78.76  '/>	<g transform="translate(742.22,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Normal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,70.51 L66.48,534.12 L852.92,534.12 L852.92,70.51 L66.48,70.51 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M652.18,114.76 L652.18,78.76 L845.23,78.76 L845.23,114.76 L652.18,114.76 Z  '/></g>
+	<g id="gnuplot_plot_1a" ><title>Before: Naive CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '105.18,534.12 132.65,534.12 132.65,172.03 105.18,172.03 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M105.18,534.12 L105.18,172.04 L132.64,172.04 L132.64,534.12 L105.18,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '230.01,534.12 257.48,534.12 257.48,140.70 230.01,140.70 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M230.01,534.12 L230.01,140.71 L257.47,140.71 L257.47,534.12 L230.01,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '354.84,534.12 382.31,534.12 382.31,390.99 354.84,390.99 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M354.84,534.12 L354.84,391.00 L382.30,391.00 L382.30,534.12 L354.84,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '479.67,534.12 507.15,534.12 507.15,363.41 479.67,363.41 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M479.67,534.12 L479.67,363.42 L507.14,363.42 L507.14,534.12 L479.67,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '604.50,534.12 631.98,534.12 631.98,378.16 604.50,378.16 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M604.50,534.12 L604.50,378.17 L631.97,378.17 L631.97,534.12 L604.50,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '729.34,534.12 756.81,534.12 756.81,363.29 729.34,363.29 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M729.34,534.12 L729.34,363.30 L756.80,363.30 L756.80,534.12 L729.34,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2a" ><title>After: S1 Tube-Theory CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '133.89,534.12 161.36,534.12 161.36,131.01 133.89,131.01 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M133.89,534.12 L133.89,131.02 L161.35,131.02 L161.35,534.12 L133.89,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '258.72,534.12 286.19,534.12 286.19,130.97 258.72,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M258.72,534.12 L258.72,130.98 L286.18,130.98 L286.18,534.12 L258.72,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '383.55,534.12 411.03,534.12 411.03,130.97 383.55,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M383.55,534.12 L383.55,130.98 L411.02,130.98 L411.02,534.12 L383.55,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '508.38,534.12 535.86,534.12 535.86,130.97 508.38,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M508.38,534.12 L508.38,130.98 L535.85,130.98 L535.85,534.12 L508.38,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '633.22,534.12 660.69,534.12 660.69,130.97 633.22,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M633.22,534.12 L633.22,130.98 L660.68,130.98 L660.68,534.12 L633.22,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '758.05,534.12 785.52,534.12 785.52,130.97 758.05,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M758.05,534.12 L758.05,130.98 L785.51,130.98 L785.51,534.12 L758.05,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3a" ><title>After: S1 Tube-DualProbe CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '162.60,534.12 190.07,534.12 190.07,131.88 162.60,131.88 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M162.60,534.12 L162.60,131.89 L190.06,131.89 L190.06,534.12 L162.60,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '287.43,534.12 314.91,534.12 314.91,130.97 287.43,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M287.43,534.12 L287.43,130.98 L314.90,130.98 L314.90,534.12 L287.43,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '412.26,534.12 439.74,534.12 439.74,145.27 412.26,145.27 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M412.26,534.12 L412.26,145.28 L439.73,145.28 L439.73,534.12 L412.26,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '537.10,534.12 564.57,534.12 564.57,136.41 537.10,136.41 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M537.10,534.12 L537.10,136.42 L564.56,136.42 L564.56,534.12 L537.10,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '661.93,534.12 689.40,534.12 689.40,136.34 661.93,136.34 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M661.93,534.12 L661.93,136.35 L689.39,136.35 L689.39,534.12 L661.93,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '786.76,534.12 814.23,534.12 814.23,134.64 786.76,134.64 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M786.76,534.12 L786.76,134.65 L814.22,134.65 L814.22,534.12 L786.76,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '652.18,114.76 845.23,114.76 845.23,78.76 652.18,78.76 '/>
+	</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M652.18,114.76 L652.18,78.76 L845.23,78.76 L845.23,114.76 L652.18,114.76 Z  '/></g>
+	<g id="gnuplot_plot_1a" ><title>Before: Naive CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,87.36)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Before: Naive CF</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '808.98,87.76 839.63,87.76 839.63,81.76 808.98,81.76 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,87.76 L839.63,87.76 L839.63,81.76 L808.98,81.76 L808.98,87.76 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2a" ><title>After: S1 Tube-Theory CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,99.36)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: S1 Tube-Theory CF</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '808.98,99.76 839.63,99.76 839.63,93.76 808.98,93.76 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,99.76 L839.63,99.76 L839.63,93.76 L808.98,93.76 L808.98,99.76 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3a" ><title>After: S1 Tube-DualProbe CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,111.36)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: S1 Tube-DualProbe CF</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '808.98,111.76 839.63,111.76 839.63,105.76 808.98,105.76 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,111.76 L839.63,111.76 L839.63,105.76 L808.98,105.76 L808.98,111.76 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+<g fill="none" color="white" stroke="rgb( 41, 128, 185)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,70.51 L66.48,534.12 L852.92,534.12 L852.92,70.51 L66.48,70.51 Z  '/>	<g transform="translate(17.58,302.32) rotate(270.00)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Exact 28-Digit Recovery Rate (%)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(459.70,49.34)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >(A) S1 (1M Trials): Dirty Pipeline Recovery — Naive CF vs Tube-CF</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,534.12 L1728.92,534.12  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,534.12 L950.73,534.12 M1728.92,534.12 L1720.67,534.12  '/>	<g transform="translate(934.79,537.70)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,453.49 L1728.92,453.49  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,453.49 L950.73,453.49 M1728.92,453.49 L1720.67,453.49  '/>	<g transform="translate(934.79,457.07)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,372.86 L1728.92,372.86  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,372.86 L950.73,372.86 M1728.92,372.86 L1720.67,372.86  '/>	<g transform="translate(934.79,376.44)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 40</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,292.24 L1550.58,292.24 M1721.23,292.24 L1728.92,292.24  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,292.24 L950.73,292.24 M1728.92,292.24 L1720.67,292.24  '/>	<g transform="translate(934.79,295.82)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,211.61 L1728.92,211.61  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,211.61 L950.73,211.61 M1728.92,211.61 L1720.67,211.61  '/>	<g transform="translate(934.79,215.19)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 80</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,130.98 L1728.92,130.98  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,130.98 L950.73,130.98 M1728.92,130.98 L1720.67,130.98  '/>	<g transform="translate(934.79,134.56)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M994.91,534.12 L994.91,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M994.91,534.12 L994.91,525.87 M994.91,70.51 L994.91,78.76  '/>	<g transform="translate(994.06,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sparse</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1119.74,534.12 L1119.74,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1119.74,534.12 L1119.74,525.87 M1119.74,70.51 L1119.74,78.76  '/>	<g transform="translate(1118.89,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1244.57,534.12 L1244.57,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1244.57,534.12 L1244.57,525.87 M1244.57,70.51 L1244.57,78.76  '/>	<g transform="translate(1243.72,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1369.40,534.12 L1369.40,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1369.40,534.12 L1369.40,525.87 M1369.40,70.51 L1369.40,78.76  '/>	<g transform="translate(1368.55,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighKurt-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1494.24,534.12 L1494.24,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1494.24,534.12 L1494.24,525.87 M1494.24,70.51 L1494.24,78.76  '/>	<g transform="translate(1493.39,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >LowSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1619.07,534.12 L1619.07,320.32 M1619.07,284.32 L1619.07,70.51  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1619.07,534.12 L1619.07,525.87 M1619.07,70.51 L1619.07,78.76  '/>	<g transform="translate(1618.22,544.95) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Normal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,70.51 L942.48,534.12 L1728.92,534.12 L1728.92,70.51 L942.48,70.51 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1550.58,320.32 L1550.58,284.32 L1721.23,284.32 L1721.23,320.32 L1550.58,320.32 Z  '/></g>
+	<g id="gnuplot_plot_1b" ><title>Before: Scalar CF (K=1)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2b" ><title>After: Exact LLL (K=4)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1009.89,534.12 1037.36,534.12 1037.36,130.97 1009.89,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1009.89,534.12 L1009.89,130.98 L1037.35,130.98 L1037.35,534.12 L1009.89,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1134.72,534.12 1162.19,534.12 1162.19,130.97 1134.72,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1134.72,534.12 L1134.72,130.98 L1162.18,130.98 L1162.18,534.12 L1134.72,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1259.55,534.12 1287.03,534.12 1287.03,309.86 1259.55,309.86 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1259.55,534.12 L1259.55,309.87 L1287.02,309.87 L1287.02,534.12 L1259.55,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1384.38,534.12 1411.86,534.12 1411.86,206.56 1384.38,206.56 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1384.38,534.12 L1384.38,206.57 L1411.85,206.57 L1411.85,534.12 L1384.38,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1509.22,534.12 1536.69,534.12 1536.69,196.48 1509.22,196.48 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1509.22,534.12 L1509.22,196.49 L1536.68,196.49 L1536.68,534.12 L1509.22,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1634.05,534.12 1661.52,534.12 1661.52,193.96 1634.05,193.96 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1634.05,534.12 L1634.05,193.97 L1661.51,193.97 L1661.51,534.12 L1634.05,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3b" ><title>After: Exact LLL (K=8)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1038.60,534.12 1066.07,534.12 1066.07,130.97 1038.60,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1038.60,534.12 L1038.60,130.98 L1066.06,130.98 L1066.06,534.12 L1038.60,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1163.43,534.12 1190.91,534.12 1190.91,130.97 1163.43,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1163.43,534.12 L1163.43,130.98 L1190.90,130.98 L1190.90,534.12 L1163.43,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1288.26,534.12 1315.74,534.12 1315.74,130.97 1288.26,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1288.26,534.12 L1288.26,130.98 L1315.73,130.98 L1315.73,534.12 L1288.26,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1413.10,534.12 1440.57,534.12 1440.57,130.97 1413.10,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1413.10,534.12 L1413.10,130.98 L1440.56,130.98 L1440.56,534.12 L1413.10,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1537.93,534.12 1565.40,534.12 1565.40,130.97 1537.93,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1537.93,534.12 L1537.93,130.98 L1565.39,130.98 L1565.39,534.12 L1537.93,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1662.76,534.12 1690.23,534.12 1690.23,130.97 1662.76,130.97 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1662.76,534.12 L1662.76,130.98 L1690.22,130.98 L1690.22,534.12 L1662.76,534.12 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '1550.58,320.32 1721.23,320.32 1721.23,284.32 1550.58,284.32 '/>
+	</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1550.58,320.32 L1550.58,284.32 L1721.23,284.32 L1721.23,320.32 L1550.58,320.32 Z  '/></g>
+	<g id="gnuplot_plot_1b" ><title>Before: Scalar CF (K=1)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,292.92)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Before: Scalar CF (K=1)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(192,  57,  43)' fill-opacity = '0.850000' points = '1684.98,293.32 1715.63,293.32 1715.63,287.32 1684.98,287.32 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,293.32 L1715.63,293.32 L1715.63,287.32 L1684.98,287.32 L1684.98,293.32 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2b" ><title>After: Exact LLL (K=4)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,304.92)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: Exact LLL (K=4)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1684.98,305.32 1715.63,305.32 1715.63,299.32 1684.98,299.32 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,305.32 L1715.63,305.32 L1715.63,299.32 L1684.98,299.32 L1684.98,305.32 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3b" ><title>After: Exact LLL (K=8)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,316.92)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: Exact LLL (K=8)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 22, 160, 133)' fill-opacity = '0.850000' points = '1684.98,317.32 1715.63,317.32 1715.63,311.32 1684.98,311.32 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,317.32 L1715.63,317.32 L1715.63,311.32 L1684.98,311.32 L1684.98,317.32 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+<g fill="none" color="white" stroke="rgb( 22, 160, 133)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,70.51 L942.48,534.12 L1728.92,534.12 L1728.92,70.51 L942.48,70.51 Z  '/>	<g transform="translate(893.58,302.32) rotate(270.00)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Exact 28-Digit Recovery from float64 (%)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1335.70,49.34)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >(B) S2 (Q > 2</tspan><tspan font-family="Sans"  font-size="8.8" dy="-5.50px">26</tspan><tspan font-family="Sans"  font-size="11.0" dy="5.50px">): float64 Recovery — Scalar CF (K=1) vs Exact LLL (K=4, 8)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,1087.62 L852.92,1087.62  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,1087.62 L74.73,1087.62 M852.92,1087.62 L844.67,1087.62  '/>	<g transform="translate(58.79,1091.20)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,1006.99 L852.92,1006.99  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,1006.99 L74.73,1006.99 M852.92,1006.99 L844.67,1006.99  '/>	<g transform="translate(58.79,1010.57)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,926.36 L852.92,926.36  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,926.36 L74.73,926.36 M852.92,926.36 L844.67,926.36  '/>	<g transform="translate(58.79,929.94)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 40</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,845.73 L646.58,845.73 M845.23,845.73 L852.92,845.73  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,845.73 L74.73,845.73 M852.92,845.73 L844.67,845.73  '/>	<g transform="translate(58.79,849.31)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,765.10 L852.92,765.10  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,765.10 L74.73,765.10 M852.92,765.10 L844.67,765.10  '/>	<g transform="translate(58.79,768.68)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 80</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M66.48,684.47 L852.92,684.47  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,684.47 L74.73,684.47 M852.92,684.47 L844.67,684.47  '/>	<g transform="translate(58.79,688.05)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M118.91,1087.62 L118.91,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M118.91,1087.62 L118.91,1079.37 M118.91,624.00 L118.91,632.25  '/>	<g transform="translate(118.06,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sparse</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M243.74,1087.62 L243.74,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M243.74,1087.62 L243.74,1079.37 M243.74,624.00 L243.74,632.25  '/>	<g transform="translate(242.89,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M368.57,1087.62 L368.57,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M368.57,1087.62 L368.57,1079.37 M368.57,624.00 L368.57,632.25  '/>	<g transform="translate(367.72,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M493.40,1087.62 L493.40,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M493.40,1087.62 L493.40,1079.37 M493.40,624.00 L493.40,632.25  '/>	<g transform="translate(492.55,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighKurt-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M618.24,1087.62 L618.24,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M618.24,1087.62 L618.24,1079.37 M618.24,624.00 L618.24,632.25  '/>	<g transform="translate(617.39,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >LowSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M743.07,1087.62 L743.07,873.81 M743.07,837.81 L743.07,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M743.07,1087.62 L743.07,1079.37 M743.07,624.00 L743.07,632.25  '/>	<g transform="translate(742.22,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Normal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,624.00 L66.48,1087.62 L852.92,1087.62 L852.92,624.00 L66.48,624.00 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M646.58,873.81 L646.58,837.81 L845.23,837.81 L845.23,873.81 L646.58,873.81 Z  '/></g>
+	<g id="gnuplot_plot_1c" ><title>Before: Naive Rational CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2c" ><title>After: S3 TF-IDF Log Sieve</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '133.89,1087.62 161.36,1087.62 161.36,684.46 133.89,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M133.89,1087.62 L133.89,684.47 L161.35,684.47 L161.35,1087.62 L133.89,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '258.72,1087.62 286.19,1087.62 286.19,684.46 258.72,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M258.72,1087.62 L258.72,684.47 L286.18,684.47 L286.18,1087.62 L258.72,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '383.55,1087.62 411.03,1087.62 411.03,684.46 383.55,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M383.55,1087.62 L383.55,684.47 L411.02,684.47 L411.02,1087.62 L383.55,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '508.38,1087.62 535.86,1087.62 535.86,684.46 508.38,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M508.38,1087.62 L508.38,684.47 L535.85,684.47 L535.85,1087.62 L508.38,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '633.22,1087.62 660.69,1087.62 660.69,684.46 633.22,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M633.22,1087.62 L633.22,684.47 L660.68,684.47 L660.68,1087.62 L633.22,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '758.05,1087.62 785.52,1087.62 785.52,684.46 758.05,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M758.05,1087.62 L758.05,684.47 L785.51,684.47 L785.51,1087.62 L758.05,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3c" ><title>After: S3 UMAP 2-Step Newton</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '162.60,1087.62 190.07,1087.62 190.07,684.46 162.60,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M162.60,1087.62 L162.60,684.47 L190.06,684.47 L190.06,1087.62 L162.60,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '287.43,1087.62 314.91,1087.62 314.91,684.46 287.43,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M287.43,1087.62 L287.43,684.47 L314.90,684.47 L314.90,1087.62 L287.43,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '412.26,1087.62 439.74,1087.62 439.74,684.46 412.26,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M412.26,1087.62 L412.26,684.47 L439.73,684.47 L439.73,1087.62 L412.26,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '537.10,1087.62 564.57,1087.62 564.57,684.46 537.10,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M537.10,1087.62 L537.10,684.47 L564.56,684.47 L564.56,1087.62 L537.10,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '661.93,1087.62 689.40,1087.62 689.40,684.46 661.93,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M661.93,1087.62 L661.93,684.47 L689.39,684.47 L689.39,1087.62 L661.93,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '786.76,1087.62 814.23,1087.62 814.23,684.46 786.76,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M786.76,1087.62 L786.76,684.47 L814.22,684.47 L814.22,1087.62 L786.76,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '646.58,873.81 845.23,873.81 845.23,837.81 646.58,837.81 '/>
+	</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M646.58,873.81 L646.58,837.81 L845.23,837.81 L845.23,873.81 L646.58,873.81 Z  '/></g>
+	<g id="gnuplot_plot_1c" ><title>Before: Naive Rational CF</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,846.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Before: Naive Rational CF</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(149, 165, 166)' fill-opacity = '0.850000' points = '808.98,846.81 839.63,846.81 839.63,840.81 808.98,840.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,846.81 L839.63,846.81 L839.63,840.81 L808.98,840.81 L808.98,846.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2c" ><title>After: S3 TF-IDF Log Sieve</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,858.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: S3 TF-IDF Log Sieve</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(142,  68, 173)' fill-opacity = '0.850000' points = '808.98,858.81 839.63,858.81 839.63,852.81 808.98,852.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,858.81 L839.63,858.81 L839.63,852.81 L808.98,852.81 L808.98,858.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3c" ><title>After: S3 UMAP 2-Step Newton</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(803.38,870.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: S3 UMAP 2-Step Newton</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '808.98,870.81 839.63,870.81 839.63,864.81 808.98,864.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M808.98,870.81 L839.63,870.81 L839.63,864.81 L808.98,864.81 L808.98,870.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+<g fill="none" color="white" stroke="rgb(230, 126,  34)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M66.48,624.00 L66.48,1087.62 L852.92,1087.62 L852.92,624.00 L66.48,624.00 Z  '/>	<g transform="translate(17.58,855.81) rotate(270.00)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Exact 28-Digit Transcendental Recovery (%)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(459.70,602.83)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >(C) S3: Transcendental TF-IDF (p=16) and UMAP (2-Step Newton from p=8)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,1087.62 L1728.92,1087.62  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,1087.62 L950.73,1087.62 M1728.92,1087.62 L1720.67,1087.62  '/>	<g transform="translate(934.79,1091.20)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,1006.99 L1728.92,1006.99  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,1006.99 L950.73,1006.99 M1728.92,1006.99 L1720.67,1006.99  '/>	<g transform="translate(934.79,1010.57)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,926.36 L1728.92,926.36  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,926.36 L950.73,926.36 M1728.92,926.36 L1720.67,926.36  '/>	<g transform="translate(934.79,929.94)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 40</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,845.73 L1522.58,845.73 M1721.23,845.73 L1728.92,845.73  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,845.73 L950.73,845.73 M1728.92,845.73 L1720.67,845.73  '/>	<g transform="translate(934.79,849.31)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,765.10 L1728.92,765.10  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,765.10 L950.73,765.10 M1728.92,765.10 L1720.67,765.10  '/>	<g transform="translate(934.79,768.68)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 80</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M942.48,684.47 L1728.92,684.47  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,684.47 L950.73,684.47 M1728.92,684.47 L1720.67,684.47  '/>	<g transform="translate(934.79,688.05)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="11.00"  text-anchor="end">
+		<text><tspan font-family="Sans" > 100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M994.91,1087.62 L994.91,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M994.91,1087.62 L994.91,1079.37 M994.91,624.00 L994.91,632.25  '/>	<g transform="translate(994.06,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sparse</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1119.74,1087.62 L1119.74,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1119.74,1087.62 L1119.74,1079.37 M1119.74,624.00 L1119.74,632.25  '/>	<g transform="translate(1118.89,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Binom-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1244.57,1087.62 L1244.57,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1244.57,1087.62 L1244.57,1079.37 M1244.57,624.00 L1244.57,632.25  '/>	<g transform="translate(1243.72,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1369.40,1087.62 L1369.40,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1369.40,1087.62 L1369.40,1079.37 M1369.40,624.00 L1369.40,632.25  '/>	<g transform="translate(1368.55,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >HighKurt-Sym</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1494.24,1087.62 L1494.24,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1494.24,1087.62 L1494.24,1079.37 M1494.24,624.00 L1494.24,632.25  '/>	<g transform="translate(1493.39,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >LowSkewKurt</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.90" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(216, 222, 233)' stroke-dasharray='2,4' class="gridline"  d='M1619.07,1087.62 L1619.07,873.81 M1619.07,837.81 L1619.07,624.00  '/></g>
+<g fill="none" color="gray" stroke="rgb(216, 222, 233)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M1619.07,1087.62 L1619.07,1079.37 M1619.07,624.00 L1619.07,632.25  '/>	<g transform="translate(1618.22,1098.45) rotate(15.00)" stroke="none" fill="rgb(46,52,64)" font-family="Sans" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Sans" >Normal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,624.00 L942.48,1087.62 L1728.92,1087.62 L1728.92,624.00 L942.48,624.00 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="rgb( 46,  52,  64)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1522.58,873.81 L1522.58,837.81 L1721.23,837.81 L1721.23,873.81 L1522.58,873.81 Z  '/></g>
+	<g id="gnuplot_plot_1d" ><title>TwoSum (f32 Input Drift)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '981.18,1087.62 1008.65,1087.62 1008.65,684.46 981.18,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M981.18,1087.62 L981.18,684.47 L1008.64,684.47 L1008.64,1087.62 L981.18,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1106.01,1087.62 1133.48,1087.62 1133.48,723.52 1106.01,723.52 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1106.01,1087.62 L1106.01,723.53 L1133.47,723.53 L1133.47,1087.62 L1106.01,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1230.84,1087.62 1258.31,1087.62 1258.31,1081.10 1230.84,1081.10 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1230.84,1087.62 L1230.84,1081.11 L1258.30,1081.11 L1258.30,1087.62 L1230.84,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1355.67,1087.62 1383.15,1087.62 1383.15,1080.65 1355.67,1080.65 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1355.67,1087.62 L1355.67,1080.66 L1383.14,1080.66 L1383.14,1087.62 L1355.67,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1480.50,1087.62 1507.98,1087.62 1507.98,1074.29 1480.50,1074.29 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1480.50,1087.62 L1480.50,1074.30 L1507.97,1074.30 L1507.97,1087.62 L1480.50,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1605.34,1087.62 1632.81,1087.62 1632.81,1077.43 1605.34,1077.43 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1605.34,1087.62 L1605.34,1077.44 L1632.80,1077.44 L1632.80,1087.62 L1605.34,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2d" ><title>Stochastic Rounding (Noise)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1009.89,1087.62 1037.36,1087.62 1037.36,821.29 1009.89,821.29 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1009.89,1087.62 L1009.89,821.30 L1037.35,821.30 L1037.35,1087.62 L1009.89,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1134.72,1087.62 1162.19,1087.62 1162.19,1001.35 1134.72,1001.35 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1134.72,1087.62 L1134.72,1001.36 L1162.18,1001.36 L1162.18,1087.62 L1134.72,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1259.55,1087.62 1287.03,1087.62 1287.03,1087.33 1259.55,1087.33 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1259.55,1087.62 L1259.55,1087.34 L1287.02,1087.34 L1287.02,1087.62 L1259.55,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1384.38,1087.62 1411.86,1087.62 1411.86,1087.22 1384.38,1087.22 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1384.38,1087.62 L1384.38,1087.23 L1411.85,1087.23 L1411.85,1087.62 L1384.38,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1509.22,1087.62 1536.69,1087.62 1536.69,1087.12 1509.22,1087.12 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1509.22,1087.62 L1509.22,1087.13 L1536.68,1087.13 L1536.68,1087.62 L1509.22,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1634.05,1087.62 1661.52,1087.62 1661.52,1087.22 1634.05,1087.22 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1634.05,1087.62 L1634.05,1087.23 L1661.51,1087.23 L1661.51,1087.62 L1634.05,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3d" ><title>After: S4 Split-Input TwoSum</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1038.60,1087.62 1066.07,1087.62 1066.07,684.46 1038.60,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1038.60,1087.62 L1038.60,684.47 L1066.06,684.47 L1066.06,1087.62 L1038.60,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1163.43,1087.62 1190.91,1087.62 1190.91,684.46 1163.43,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1163.43,1087.62 L1163.43,684.47 L1190.90,684.47 L1190.90,1087.62 L1163.43,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1288.26,1087.62 1315.74,1087.62 1315.74,684.46 1288.26,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1288.26,1087.62 L1288.26,684.47 L1315.73,684.47 L1315.73,1087.62 L1288.26,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1413.10,1087.62 1440.57,1087.62 1440.57,684.46 1413.10,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1413.10,1087.62 L1413.10,684.47 L1440.56,684.47 L1440.56,1087.62 L1413.10,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1537.93,1087.62 1565.40,1087.62 1565.40,684.46 1537.93,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1537.93,1087.62 L1537.93,684.47 L1565.39,684.47 L1565.39,1087.62 L1537.93,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1662.76,1087.62 1690.23,1087.62 1690.23,684.46 1662.76,684.46 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1662.76,1087.62 L1662.76,684.47 L1690.22,684.47 L1690.22,1087.62 L1662.76,1087.62 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '1522.58,873.81 1721.23,873.81 1721.23,837.81 1522.58,837.81 '/>
+	</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1522.58,873.81 L1522.58,837.81 L1721.23,837.81 L1721.23,873.81 L1522.58,873.81 Z  '/></g>
+	<g id="gnuplot_plot_1d" ><title>TwoSum (f32 Input Drift)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,846.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >TwoSum (f32 Input Drift)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 41, 128, 185)' fill-opacity = '0.850000' points = '1684.98,846.81 1715.63,846.81 1715.63,840.81 1684.98,840.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,846.81 L1715.63,846.81 L1715.63,840.81 L1684.98,840.81 L1684.98,846.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_2d" ><title>Stochastic Rounding (Noise)</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,858.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >Stochastic Rounding (Noise)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(230, 126,  34)' fill-opacity = '0.850000' points = '1684.98,858.81 1715.63,858.81 1715.63,852.81 1684.98,852.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,858.81 L1715.63,858.81 L1715.63,852.81 L1684.98,852.81 L1684.98,858.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+	<g id="gnuplot_plot_3d" ><title>After: S4 Split-Input TwoSum</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1679.38,870.41)" stroke="none" fill="black" font-family="Sans" font-size="8.00"  text-anchor="end">
+		<text><tspan font-family="Sans" >After: S4 Split-Input TwoSum</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb( 39, 174,  96)' fill-opacity = '0.850000' points = '1684.98,870.81 1715.63,870.81 1715.63,864.81 1684.98,864.81 '/>
+	</g>
+	<path stroke='rgb( 34,  34,  34)'  d='M1684.98,870.81 L1715.63,870.81 L1715.63,864.81 L1684.98,864.81 L1684.98,870.81 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	</g>
+<g fill="none" color="white" stroke="rgb( 39, 174,  96)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 46,  52,  64)'  d='M942.48,624.00 L942.48,1087.62 L1728.92,1087.62 L1728.92,624.00 L942.48,624.00 Z  '/>	<g transform="translate(893.58,855.81) rotate(270.00)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >Exact 28-Digit Recovery After 128-Step Sum (%)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1335.70,602.83)" stroke="none" fill="black" font-family="Sans" font-size="11.00"  text-anchor="middle">
+		<text><tspan font-family="Sans" >(D) S4 (1M Trials): 28-Digit Inverse Recovery — TwoSum(In32) vs SR vs Split-TwoSum</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+

@@ -1,0 +1,7 @@
+dist_num,dist_id,short_name,b_shift,log10_b_shift,mean_effective_digits,digits_lost_from_f64,naive_cf_rec_pct,naive_cf_mcse_pct,naive_false_lock_pct,tube_theory_rec_pct,tube_theory_mcse_pct,tube_dualprobe_rec_pct,tube_dualprobe_mcse_pct,gain_tube_vs_naive_pct
+1,D1_BIN_SPARSE,Binom-Sparse,20000.0,4.301,9.724,6.231,64.6875,0.8449,35.3125,99.8438,0.0698,95.2812,0.3748,35.1562
+2,D2_BIN_SYM,Binom-Sym,20000.0,4.301,11.424,4.531,89.2188,0.5483,10.7812,100.0,0.0,100.0,0.0,10.7812
+3,D3_HIGH_SKEW_KURT,HighSkewKurt,20000.0,4.301,12.014,3.941,24.3125,0.7583,75.6875,97.375,0.2826,91.5938,0.4905,73.0625
+4,D4_HIGH_KURT_SYM,HighKurt-Sym,20000.0,4.301,12.499,3.456,28.3125,0.7964,71.6875,99.0625,0.1704,97.0,0.3016,70.75
+5,D5_LOW_SKEW_KURT,LowSkewKurt,20000.0,4.301,11.79,4.165,24.6875,0.7622,75.3125,99.2188,0.1556,96.3438,0.3318,74.5312
+6,D6_NORMAL,Normal,20000.0,4.301,12.291,3.664,29.5,0.8062,70.5,99.25,0.1525,96.7188,0.3149,69.75

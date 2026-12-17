@@ -1,0 +1,7 @@
+dist_num,dist_id,short_name,mean_theo_skew,med_theo_kurt,s1_naive_1M_pct,s1_tube_1M_pct,s1_dual_1M_pct,s2_f64_K1_pct,s2_f64_K4_pct,s2_f64_K8_pct,s3_tfidf_naive_p16_pct,s3_tfidf_sieve_p16_pct,s3_umap_f32_2step_pct,s4_naive_collapse_1M_pct,s4_split2s_collapse_1M_pct,s4_twosum_in32_inv28_pct,s4_stoch_sr_inv28_pct,s4_split2s_inv28_pct
+1,D1_BIN_SPARSE,Binom-Sparse,0.485,0.2091,89.815,99.991,99.7744,0.0,100.0,100.0,0.0,100.0,100.0,34.6246,0.0,100.0,66.0603,100.0
+2,D2_BIN_SYM,Binom-Sym,-0.0045,-0.0197,97.5863,100.0,100.0,0.0,100.0,100.0,0.0,100.0,100.0,1.1484,0.0,90.3118,21.3962,100.0
+3,D3_HIGH_SKEW_KURT,HighSkewKurt,11.3221,526.8917,35.5026,100.0,96.4527,0.0,55.625,100.0,0.0,100.0,100.0,1.2789,0.0,1.6155,0.0699,100.0
+4,D4_HIGH_KURT_SYM,HighKurt-Sym,0.0,7.8525,42.3415,100.0,98.6512,0.0,81.25,100.0,0.0,100.0,100.0,0.8236,0.0,1.7258,0.0957,99.9999
+5,D5_LOW_SKEW_KURT,LowSkewKurt,-0.002,-1.446,38.6849,100.0,98.6671,0.0,83.75,100.0,0.0,100.0,100.0,1.0464,0.0,3.304,0.1218,100.0
+6,D6_NORMAL,Normal,0.0,0.0,42.3725,100.0,99.0907,0.0,84.375,100.0,0.0,100.0,100.0,0.574,0.0,2.5253,0.0966,100.0

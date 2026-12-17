@@ -1,0 +1,1115 @@
+{
+  "master_entropy_seed_hex": "0x489cc57548b3aeae",
+  "n_strata": 16,
+  "trial_tiers": [
+    100,
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "distributions": [
+    [
+      "D1_BIN_SPARSE",
+      "Binomial (Sparse Minority)"
+    ],
+    [
+      "D2_BIN_SYM",
+      "Binomial (Near-Symmetric)"
+    ],
+    [
+      "D3_HIGH_SKEW_KURT",
+      "High-Skew & High-Kurtosis (Lognormal-Lattice)"
+    ],
+    [
+      "D4_HIGH_KURT_SYM",
+      "High-Kurtosis Symmetric (Student-t Lattice)"
+    ],
+    [
+      "D5_LOW_SKEW_KURT",
+      "Low-Skew & Low-Kurtosis (Platykurtic Beta)"
+    ],
+    [
+      "D6_NORMAL",
+      "Normal Distribution (Gaussian Lattice)"
+    ]
+  ],
+  "short_names": {
+    "D1_BIN_SPARSE": "Binom-Sparse",
+    "D2_BIN_SYM": "Binom-Sym",
+    "D3_HIGH_SKEW_KURT": "HighSkewKurt",
+    "D4_HIGH_KURT_SYM": "HighKurt-Sym",
+    "D5_LOW_SKEW_KURT": "LowSkewKurt",
+    "D6_NORMAL": "Normal"
+  },
+  "strata": {
+    "D1_BIN_SPARSE": [
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 0,
+        "stratum_seed": 3907970964641462947,
+        "scale_M": 200,
+        "theo_skewness": 0.396705,
+        "theo_excess_kurtosis": 0.147375,
+        "params_json": "{\"m\": 200, \"q\": 0.029031745515042465, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 1,
+        "stratum_seed": 1558605205472826748,
+        "scale_M": 125,
+        "theo_skewness": 0.577595,
+        "theo_excess_kurtosis": 0.317616,
+        "params_json": "{\"m\": 125, \"q\": 0.022381813122028922, \"scale_M\": 125}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 2,
+        "stratum_seed": 2387253685384883496,
+        "scale_M": 100,
+        "theo_skewness": 0.403657,
+        "theo_excess_kurtosis": 0.142939,
+        "params_json": "{\"m\": 100, \"q\": 0.05197751817384993, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 3,
+        "stratum_seed": 1780654076370268178,
+        "scale_M": 100,
+        "theo_skewness": 0.443503,
+        "theo_excess_kurtosis": 0.176695,
+        "params_json": "{\"m\": 100, \"q\": 0.04420228527223746, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 4,
+        "stratum_seed": 1774594411307535034,
+        "scale_M": 200,
+        "theo_skewness": 0.430012,
+        "theo_excess_kurtosis": 0.17491,
+        "params_json": "{\"m\": 200, \"q\": 0.025027277908888926, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 5,
+        "stratum_seed": 239289775658490271,
+        "scale_M": 125,
+        "theo_skewness": 0.634472,
+        "theo_excess_kurtosis": 0.386555,
+        "params_json": "{\"m\": 125, \"q\": 0.018761631553156334, \"scale_M\": 125}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 6,
+        "stratum_seed": 282836250769221536,
+        "scale_M": 150,
+        "theo_skewness": 0.538604,
+        "theo_excess_kurtosis": 0.276761,
+        "params_json": "{\"m\": 150, \"q\": 0.021508990155283982, \"scale_M\": 150}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 7,
+        "stratum_seed": 4499027209958732933,
+        "scale_M": 50,
+        "theo_skewness": 0.528047,
+        "theo_excess_kurtosis": 0.238833,
+        "params_json": "{\"m\": 50, \"q\": 0.059246320733978855, \"scale_M\": 50}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 8,
+        "stratum_seed": 2416703187402439028,
+        "scale_M": 100,
+        "theo_skewness": 0.445193,
+        "theo_excess_kurtosis": 0.178197,
+        "params_json": "{\"m\": 100, \"q\": 0.043910114539582726, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 9,
+        "stratum_seed": 2928994664516434329,
+        "scale_M": 150,
+        "theo_skewness": 0.454141,
+        "theo_excess_kurtosis": 0.192911,
+        "params_json": "{\"m\": 150, \"q\": 0.02949309809528093, \"scale_M\": 150}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 10,
+        "stratum_seed": 2932052808614540969,
+        "scale_M": 200,
+        "theo_skewness": 0.381983,
+        "theo_excess_kurtosis": 0.135911,
+        "params_json": "{\"m\": 200, \"q\": 0.031104035570694258, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 11,
+        "stratum_seed": 1507001524366020742,
+        "scale_M": 125,
+        "theo_skewness": 0.492472,
+        "theo_excess_kurtosis": 0.226529,
+        "params_json": "{\"m\": 125, \"q\": 0.030043464803690276, \"scale_M\": 125}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 12,
+        "stratum_seed": 714479693191750726,
+        "scale_M": 200,
+        "theo_skewness": 0.456741,
+        "theo_excess_kurtosis": 0.198612,
+        "params_json": "{\"m\": 200, \"q\": 0.022371585166395216, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 13,
+        "stratum_seed": 1848711862114917637,
+        "scale_M": 125,
+        "theo_skewness": 0.588778,
+        "theo_excess_kurtosis": 0.33066,
+        "params_json": "{\"m\": 125, \"q\": 0.021593404074267374, \"scale_M\": 125}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 14,
+        "stratum_seed": 831132792048218395,
+        "scale_M": 100,
+        "theo_skewness": 0.491509,
+        "theo_excess_kurtosis": 0.221582,
+        "params_json": "{\"m\": 100, \"q\": 0.03687333724917076, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D1_BIN_SPARSE",
+        "short_name": "Binom-Sparse",
+        "dist_label": "Binomial (Sparse Minority)",
+        "stratum_idx": 15,
+        "stratum_seed": 2615460484460497446,
+        "scale_M": 75,
+        "theo_skewness": 0.49618,
+        "theo_excess_kurtosis": 0.219528,
+        "params_json": "{\"m\": 75, \"q\": 0.0466948682143528, \"scale_M\": 75}"
+      }
+    ],
+    "D2_BIN_SYM": [
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 0,
+        "stratum_seed": 466418777154314607,
+        "scale_M": 200,
+        "theo_skewness": -0.01426,
+        "theo_excess_kurtosis": -0.009797,
+        "params_json": "{\"m\": 200, \"q\": 0.5501627769721618, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 1,
+        "stratum_seed": 4424000204560173069,
+        "scale_M": 75,
+        "theo_skewness": 0.022205,
+        "theo_excess_kurtosis": -0.026174,
+        "params_json": "{\"m\": 75, \"q\": 0.45214470583107946, \"scale_M\": 75}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 2,
+        "stratum_seed": 135880277036745799,
+        "scale_M": 150,
+        "theo_skewness": -0.025529,
+        "theo_excess_kurtosis": -0.012682,
+        "params_json": "{\"m\": 150, \"q\": 0.5772294490735905, \"scale_M\": 150}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 3,
+        "stratum_seed": 2837387325341084269,
+        "scale_M": 200,
+        "theo_skewness": 0.006917,
+        "theo_excess_kurtosis": -0.009952,
+        "params_json": "{\"m\": 200, \"q\": 0.47557560431097806, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 4,
+        "stratum_seed": 892235240367177814,
+        "scale_M": 75,
+        "theo_skewness": 0.021497,
+        "theo_excess_kurtosis": -0.026205,
+        "params_json": "{\"m\": 75, \"q\": 0.45365725151222314, \"scale_M\": 75}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 5,
+        "stratum_seed": 2265663064768318795,
+        "scale_M": 100,
+        "theo_skewness": -0.000623,
+        "theo_excess_kurtosis": -0.02,
+        "params_json": "{\"m\": 100, \"q\": 0.5015565957962412, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 6,
+        "stratum_seed": 967466966094659335,
+        "scale_M": 75,
+        "theo_skewness": -0.01379,
+        "theo_excess_kurtosis": -0.026476,
+        "params_json": "{\"m\": 75, \"q\": 0.5298038325501566, \"scale_M\": 75}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 7,
+        "stratum_seed": 593670728738376168,
+        "scale_M": 200,
+        "theo_skewness": -0.011714,
+        "theo_excess_kurtosis": -0.009863,
+        "params_json": "{\"m\": 200, \"q\": 0.5412749270050997, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 8,
+        "stratum_seed": 2173115924756028649,
+        "scale_M": 100,
+        "theo_skewness": -0.021335,
+        "theo_excess_kurtosis": -0.019545,
+        "params_json": "{\"m\": 100, \"q\": 0.5530361800492937, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 9,
+        "stratum_seed": 1888405901720775335,
+        "scale_M": 100,
+        "theo_skewness": -0.002031,
+        "theo_excess_kurtosis": -0.019996,
+        "params_json": "{\"m\": 100, \"q\": 0.5050764006960995, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 10,
+        "stratum_seed": 3629796909238638792,
+        "scale_M": 125,
+        "theo_skewness": 0.019471,
+        "theo_excess_kurtosis": -0.015621,
+        "params_json": "{\"m\": 125, \"q\": 0.44589753582294284, \"scale_M\": 125}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 11,
+        "stratum_seed": 3579466023995639755,
+        "scale_M": 150,
+        "theo_skewness": -0.005481,
+        "theo_excess_kurtosis": -0.013303,
+        "params_json": "{\"m\": 150, \"q\": 0.5167734212807737, \"scale_M\": 150}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 12,
+        "stratum_seed": 2659165049183636093,
+        "scale_M": 100,
+        "theo_skewness": -0.007443,
+        "theo_excess_kurtosis": -0.019945,
+        "params_json": "{\"m\": 100, \"q\": 0.5185956409709722, \"scale_M\": 100}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 13,
+        "stratum_seed": 2016387823481588279,
+        "scale_M": 200,
+        "theo_skewness": -0.004755,
+        "theo_excess_kurtosis": -0.009977,
+        "params_json": "{\"m\": 200, \"q\": 0.5168030543279493, \"scale_M\": 200}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 14,
+        "stratum_seed": 2800069986544675830,
+        "scale_M": 50,
+        "theo_skewness": -0.038445,
+        "theo_excess_kurtosis": -0.038522,
+        "params_json": "{\"m\": 50, \"q\": 0.5673431926294439, \"scale_M\": 50}"
+      },
+      {
+        "dist_id": "D2_BIN_SYM",
+        "short_name": "Binom-Sym",
+        "dist_label": "Binomial (Near-Symmetric)",
+        "stratum_idx": 15,
+        "stratum_seed": 1341530261463078453,
+        "scale_M": 50,
+        "theo_skewness": 0.00295,
+        "theo_excess_kurtosis": -0.039991,
+        "params_json": "{\"m\": 50, \"q\": 0.4947850127491217, \"scale_M\": 50}"
+      }
+    ],
+    "D3_HIGH_SKEW_KURT": [
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 0,
+        "stratum_seed": 1843477669849293412,
+        "scale_M": 5000,
+        "theo_skewness": 11.654932,
+        "theo_excess_kurtosis": 577.742263,
+        "params_json": "{\"mu\": -0.22954321764353747, \"sigma\": 1.2133713962845727, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 1,
+        "stratum_seed": 921612649069724918,
+        "scale_M": 1000,
+        "theo_skewness": 10.442636,
+        "theo_excess_kurtosis": 431.485753,
+        "params_json": "{\"mu\": 0.21257340803388747, \"sigma\": 1.1789478148010453, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 2,
+        "stratum_seed": 1415167784774131063,
+        "scale_M": 2500,
+        "theo_skewness": 9.622138,
+        "theo_excess_kurtosis": 347.610116,
+        "params_json": "{\"mu\": -0.14208745770923845, \"sigma\": 1.1526285122338655, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 3,
+        "stratum_seed": 183728949257566278,
+        "scale_M": 2000,
+        "theo_skewness": 15.164057,
+        "theo_excess_kurtosis": 1170.572031,
+        "params_json": "{\"mu\": 0.2061121175681846, \"sigma\": 1.2919007698089395, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 4,
+        "stratum_seed": 954285671788287020,
+        "scale_M": 5000,
+        "theo_skewness": 12.814223,
+        "theo_excess_kurtosis": 744.391689,
+        "params_json": "{\"mu\": -0.29495957538604634, \"sigma\": 1.2422898976189458, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 5,
+        "stratum_seed": 1821532067421293950,
+        "scale_M": 1000,
+        "theo_skewness": 13.62817,
+        "theo_excess_kurtosis": 878.113062,
+        "params_json": "{\"mu\": 0.24256578479095237, \"sigma\": 1.2606870432660602, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 6,
+        "stratum_seed": 3715504049532402545,
+        "scale_M": 5000,
+        "theo_skewness": 16.689167,
+        "theo_excess_kurtosis": 1516.463888,
+        "params_json": "{\"mu\": 0.15214945028701976, \"sigma\": 1.319199242952145, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 7,
+        "stratum_seed": 2316356915921651239,
+        "scale_M": 5000,
+        "theo_skewness": 13.512532,
+        "theo_excess_kurtosis": 858.243935,
+        "params_json": "{\"mu\": 0.1876461716744765, \"sigma\": 1.2581589826933517, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 8,
+        "stratum_seed": 4061655720987518193,
+        "scale_M": 5000,
+        "theo_skewness": 13.925261,
+        "theo_excess_kurtosis": 930.509886,
+        "params_json": "{\"mu\": -0.1803935129671997, \"sigma\": 1.2670599409690584, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 9,
+        "stratum_seed": 2334732271023243874,
+        "scale_M": 2500,
+        "theo_skewness": 14.166452,
+        "theo_excess_kurtosis": 974.494591,
+        "params_json": "{\"mu\": 0.1547463731022538, \"sigma\": 1.2721091181822213, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 10,
+        "stratum_seed": 2259017624144599684,
+        "scale_M": 5000,
+        "theo_skewness": 8.368791,
+        "theo_excess_kurtosis": 241.157745,
+        "params_json": "{\"mu\": 0.07866683231702881, \"sigma\": 1.1063708736385927, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 11,
+        "stratum_seed": 1152496697874563766,
+        "scale_M": 1000,
+        "theo_skewness": 10.836873,
+        "theo_excess_kurtosis": 476.041134,
+        "params_json": "{\"mu\": -0.24610215768844473, \"sigma\": 1.1906762366139971, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 12,
+        "stratum_seed": 2979343963182979314,
+        "scale_M": 5000,
+        "theo_skewness": 8.32058,
+        "theo_excess_kurtosis": 237.556155,
+        "params_json": "{\"mu\": -0.228983682385913, \"sigma\": 1.1044178529196211, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 13,
+        "stratum_seed": 2385500189461795511,
+        "scale_M": 5000,
+        "theo_skewness": 6.780259,
+        "theo_excess_kurtosis": 140.107229,
+        "params_json": "{\"mu\": -0.16135461992580521, \"sigma\": 1.0332254653492519, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 14,
+        "stratum_seed": 3954447591775973919,
+        "scale_M": 2500,
+        "theo_skewness": 7.569388,
+        "theo_excess_kurtosis": 185.874376,
+        "params_json": "{\"mu\": 0.19853788719689858, \"sigma\": 1.0719954779462182, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D3_HIGH_SKEW_KURT",
+        "short_name": "HighSkewKurt",
+        "dist_label": "High-Skew & High-Kurtosis (Lognormal-Lattice)",
+        "stratum_idx": 15,
+        "stratum_seed": 4245999452179749584,
+        "scale_M": 2500,
+        "theo_skewness": 7.657931,
+        "theo_excess_kurtosis": 191.542424,
+        "params_json": "{\"mu\": -0.26415947033815124, \"sigma\": 1.0760250489814558, \"scale_M\": 2500}"
+      }
+    ],
+    "D4_HIGH_KURT_SYM": [
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 0,
+        "stratum_seed": 959484980495421073,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 7.680546,
+        "params_json": "{\"nu\": 4.781194464607463, \"loc\": 6.2486483557698005, \"scale\": 0.6778601002096197, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 1,
+        "stratum_seed": 2226575747304752412,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 7.594465,
+        "params_json": "{\"nu\": 4.790049080485113, \"loc\": 5.935865194949754, \"scale\": 0.7427145136610527, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 2,
+        "stratum_seed": 270632838815235635,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 12.090077,
+        "params_json": "{\"nu\": 4.496274774570904, \"loc\": 5.400447597878793, \"scale\": 0.5599885966804485, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 3,
+        "stratum_seed": 1232307994209374422,
+        "scale_M": 5000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 7.695614,
+        "params_json": "{\"nu\": 4.779664923039595, \"loc\": 5.399864107078729, \"scale\": 0.6435115456401844, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 4,
+        "stratum_seed": 1091576746403358811,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 9.723217,
+        "params_json": "{\"nu\": 4.617079742942049, \"loc\": 6.2477703358420875, \"scale\": 0.7439880988138585, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 5,
+        "stratum_seed": 2562913602684403699,
+        "scale_M": 5000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 14.209562,
+        "params_json": "{\"nu\": 4.422250878751219, \"loc\": 6.561382391149042, \"scale\": 0.5135134552432099, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 6,
+        "stratum_seed": 2795216694250693288,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 9.743022,
+        "params_json": "{\"nu\": 4.615825352424887, \"loc\": 6.611967089448077, \"scale\": 0.6886469157068309, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 7,
+        "stratum_seed": 2362075565097606420,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 4.183884,
+        "params_json": "{\"nu\": 5.434074204238824, \"loc\": 5.281725624934976, \"scale\": 0.7430709140880273, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 8,
+        "stratum_seed": 2027225537920822252,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 8.009371,
+        "params_json": "{\"nu\": 4.7491224554090605, \"loc\": 5.9059359415932065, \"scale\": 0.8310718549780624, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 9,
+        "stratum_seed": 3031857014963904361,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 5.4899,
+        "params_json": "{\"nu\": 5.092916049608538, \"loc\": 5.480881970728538, \"scale\": 0.5265141770019953, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 10,
+        "stratum_seed": 3049606886881923342,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 6.968565,
+        "params_json": "{\"nu\": 4.861009376895607, \"loc\": 6.142078320138246, \"scale\": 0.71328538954836, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 11,
+        "stratum_seed": 3827970425569788015,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 14.023871,
+        "params_json": "{\"nu\": 4.427841933016843, \"loc\": 5.478532009370728, \"scale\": 0.6028287671270591, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 12,
+        "stratum_seed": 944851157142087394,
+        "scale_M": 5000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 9.103892,
+        "params_json": "{\"nu\": 4.659058761823278, \"loc\": 6.2129886247620405, \"scale\": 0.521476271135858, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 13,
+        "stratum_seed": 200423751810524096,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 4.621243,
+        "params_json": "{\"nu\": 5.298351986501333, \"loc\": 4.2111361181313915, \"scale\": 0.6189272718766377, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 14,
+        "stratum_seed": 3860048474017883885,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 12.326373,
+        "params_json": "{\"nu\": 4.486761180686945, \"loc\": 5.887933863268276, \"scale\": 0.5087491624186945, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D4_HIGH_KURT_SYM",
+        "short_name": "HighKurt-Sym",
+        "dist_label": "High-Kurtosis Symmetric (Student-t Lattice)",
+        "stratum_idx": 15,
+        "stratum_seed": 1063608129223271019,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 4.149408,
+        "params_json": "{\"nu\": 5.445989429965963, \"loc\": 5.704041739507102, \"scale\": 0.6329220323923956, \"scale_M\": 2000}"
+      }
+    ],
+    "D5_LOW_SKEW_KURT": [
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 0,
+        "stratum_seed": 2819577954584076003,
+        "scale_M": 2500,
+        "theo_skewness": 0.041258,
+        "theo_excess_kurtosis": -1.439056,
+        "params_json": "{\"alpha\": 0.5689879012919901, \"beta\": 0.594799710170121, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 1,
+        "stratum_seed": 2332249269347654813,
+        "scale_M": 2000,
+        "theo_skewness": 0.026492,
+        "theo_excess_kurtosis": -1.472807,
+        "params_json": "{\"alpha\": 0.5282559094431487, \"beta\": 0.5434013810091427, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 2,
+        "stratum_seed": 1594720076534120605,
+        "scale_M": 2500,
+        "theo_skewness": -0.064728,
+        "theo_excess_kurtosis": -1.439309,
+        "params_json": "{\"alpha\": 0.597516110818025, \"beta\": 0.5573755594912153, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 3,
+        "stratum_seed": 4473708369499652031,
+        "scale_M": 2000,
+        "theo_skewness": -0.05325,
+        "theo_excess_kurtosis": -1.375621,
+        "params_json": "{\"alpha\": 0.6953018675226215, \"beta\": 0.6560024111939963, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 4,
+        "stratum_seed": 2071087326950364216,
+        "scale_M": 5000,
+        "theo_skewness": -0.038923,
+        "theo_excess_kurtosis": -1.290124,
+        "params_json": "{\"alpha\": 0.8400733707895323, \"beta\": 0.8042242599659372, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 5,
+        "stratum_seed": 4222001725681296245,
+        "scale_M": 2000,
+        "theo_skewness": 0.005499,
+        "theo_excess_kurtosis": -1.540031,
+        "params_json": "{\"alpha\": 0.44667519622986435, \"beta\": 0.4492654808150596, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 6,
+        "stratum_seed": 1421251597347543185,
+        "scale_M": 5000,
+        "theo_skewness": -0.062603,
+        "theo_excess_kurtosis": -1.516865,
+        "params_json": "{\"alpha\": 0.48764914520606756, \"beta\": 0.4564663610854672, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 7,
+        "stratum_seed": 4080073171922354048,
+        "scale_M": 2500,
+        "theo_skewness": 0.032015,
+        "theo_excess_kurtosis": -1.298687,
+        "params_json": "{\"alpha\": 0.7934311117209679, \"beta\": 0.8223383382895857, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 8,
+        "stratum_seed": 1142234237843189710,
+        "scale_M": 2000,
+        "theo_skewness": -0.00026,
+        "theo_excess_kurtosis": -1.374754,
+        "params_json": "{\"alpha\": 0.682306202704869, \"beta\": 0.6821118332848763, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 9,
+        "stratum_seed": 3425350718877629647,
+        "scale_M": 2000,
+        "theo_skewness": -0.034904,
+        "theo_excess_kurtosis": -1.356738,
+        "params_json": "{\"alpha\": 0.7224772425350308, \"beta\": 0.6952897227132351, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 10,
+        "stratum_seed": 3477277729516978889,
+        "scale_M": 2000,
+        "theo_skewness": 0.057156,
+        "theo_excess_kurtosis": -1.549994,
+        "params_json": "{\"alpha\": 0.4180571906360274, \"beta\": 0.44387742541944675, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 11,
+        "stratum_seed": 3383844755280737642,
+        "scale_M": 2000,
+        "theo_skewness": 0.024165,
+        "theo_excess_kurtosis": -1.452738,
+        "params_json": "{\"alpha\": 0.556815811669408, \"beta\": 0.5714300416944964, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 12,
+        "stratum_seed": 697787010659782117,
+        "scale_M": 5000,
+        "theo_skewness": 0.05786,
+        "theo_excess_kurtosis": -1.466011,
+        "params_json": "{\"alpha\": 0.5243796660734343, \"beta\": 0.5578000015785738, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 13,
+        "stratum_seed": 1326524417457718506,
+        "scale_M": 2500,
+        "theo_skewness": -0.035835,
+        "theo_excess_kurtosis": -1.383077,
+        "params_json": "{\"alpha\": 0.6797885202966445, \"beta\": 0.6537234601434053, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 14,
+        "stratum_seed": 3465743190335149942,
+        "scale_M": 2000,
+        "theo_skewness": -0.031909,
+        "theo_excess_kurtosis": -1.515145,
+        "params_json": "{\"alpha\": 0.4865856864661259, \"beta\": 0.4704501865009239, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D5_LOW_SKEW_KURT",
+        "short_name": "LowSkewKurt",
+        "dist_label": "Low-Skew & Low-Kurtosis (Platykurtic Beta)",
+        "stratum_idx": 15,
+        "stratum_seed": 290374168179956275,
+        "scale_M": 1000,
+        "theo_skewness": 0.046305,
+        "theo_excess_kurtosis": -1.488655,
+        "params_json": "{\"alpha\": 0.4993820454591168, \"beta\": 0.5245696857011104, \"scale_M\": 1000}"
+      }
+    ],
+    "D6_NORMAL": [
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 0,
+        "stratum_seed": 4358613858275975576,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.3667708117720574, \"sigma\": 0.46925452149558705, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 1,
+        "stratum_seed": 1268291749379005515,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.4627347607232, \"sigma\": 0.7191609790857205, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 2,
+        "stratum_seed": 3129006645887056648,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.109733408661414, \"sigma\": 0.7015995381579647, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 3,
+        "stratum_seed": 918801691117337364,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 2.979766327952147, \"sigma\": 0.30520937194132164, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 4,
+        "stratum_seed": 245327836020839635,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 4.377450464272883, \"sigma\": 0.640735366651634, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 5,
+        "stratum_seed": 223741825000819665,
+        "scale_M": 5000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.8383947318333185, \"sigma\": 0.6125749784889403, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 6,
+        "stratum_seed": 3670419903878930079,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.0463602018420586, \"sigma\": 0.6451752698173945, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 7,
+        "stratum_seed": 3288412955633348673,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.110556594987428, \"sigma\": 0.5104801578334012, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 8,
+        "stratum_seed": 277367549990264691,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.9982570423045636, \"sigma\": 0.6212269263924015, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 9,
+        "stratum_seed": 1411226537635713996,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.247023560866184, \"sigma\": 0.32931382986973373, \"scale_M\": 1000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 10,
+        "stratum_seed": 3420696774651934829,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.878440960891714, \"sigma\": 0.3598819940364938, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 11,
+        "stratum_seed": 4312617400083128685,
+        "scale_M": 2500,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 4.8045496934651695, \"sigma\": 0.5427583674451877, \"scale_M\": 2500}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 12,
+        "stratum_seed": 3846804986340009813,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 4.7941489447830055, \"sigma\": 0.5117836027390957, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 13,
+        "stratum_seed": 1323771054296643711,
+        "scale_M": 2000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 4.110666930405241, \"sigma\": 0.6072365341896603, \"scale_M\": 2000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 14,
+        "stratum_seed": 720049654878152687,
+        "scale_M": 5000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 4.202128535652447, \"sigma\": 0.6449700149135627, \"scale_M\": 5000}"
+      },
+      {
+        "dist_id": "D6_NORMAL",
+        "short_name": "Normal",
+        "dist_label": "Normal Distribution (Gaussian Lattice)",
+        "stratum_idx": 15,
+        "stratum_seed": 934232175515737212,
+        "scale_M": 1000,
+        "theo_skewness": 0.0,
+        "theo_excess_kurtosis": 0.0,
+        "params_json": "{\"mu\": 3.674972607904441, \"sigma\": 0.5658823616244999, \"scale_M\": 1000}"
+      }
+    ]
+  }
+}
