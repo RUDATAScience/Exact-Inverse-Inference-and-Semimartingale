@@ -1,0 +1,10 @@
+{
+  "master_entropy_seed_hex": "0xb53bdaac29369bef",
+  "awk_command": [
+    "gawk",
+    "--posix"
+  ],
+  "active_csv_path": "blind_csv_28d_auditor/input/demo_blind_sequences.csv",
+  "sealed_truth_csv_path": "blind_csv_28d_auditor/input/demo_ground_truth_sealed.csv",
+  "schema_profile_csv": "blind_csv_28d_auditor/output/00_csv_schema_profile.csv"
+}

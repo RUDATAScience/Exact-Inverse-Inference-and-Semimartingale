@@ -1,0 +1,56 @@
+{
+  "active_csv_path": "blind_csv_28d_auditor/input/demo_blind_sequences.csv",
+  "is_demo_csv": true,
+  "sealed_truth_csv_path": "blind_csv_28d_auditor/input/demo_ground_truth_sealed.csv",
+  "id_col_idx": 1,
+  "selection_spec": "2,3,4,5,6,7,8,9,10,11",
+  "selected_columns": [
+    {
+      "col_idx": 2,
+      "col_name": "col02_binom_sparse_dirty"
+    },
+    {
+      "col_idx": 3,
+      "col_name": "col03_binom_sym_dirty"
+    },
+    {
+      "col_idx": 4,
+      "col_name": "col04_normal_fine_dirty"
+    },
+    {
+      "col_idx": 5,
+      "col_name": "col05_largeQ_vertical_vec"
+    },
+    {
+      "col_idx": 6,
+      "col_name": "col06_coupled_post_A"
+    },
+    {
+      "col_idx": 7,
+      "col_name": "col07_coupled_post_B"
+    },
+    {
+      "col_idx": 8,
+      "col_name": "col08_coupled_post_C"
+    },
+    {
+      "col_idx": 9,
+      "col_name": "col09_coupled_post_D"
+    },
+    {
+      "col_idx": 10,
+      "col_name": "col10_tfidf_transcendental"
+    },
+    {
+      "col_idx": 11,
+      "col_name": "col11_continuous_gaussian"
+    }
+  ],
+  "coupled_group_config": {
+    "mode": "NONE",
+    "explicit_groups": []
+  },
+  "selected_raw_tokens_tsv": "blind_csv_28d_auditor/output/00b_selected_raw_tokens.tsv",
+  "n_selected_columns": 10,
+  "n_extracted_rows": 48
+}

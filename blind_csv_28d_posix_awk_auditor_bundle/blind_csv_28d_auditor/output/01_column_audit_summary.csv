@@ -1,0 +1,11 @@
+plot_order,col_idx,col_name,valid_rows,certified_28d_rows,safe_abstain_rows,certified_coverage_pct,safe_abstain_pct,coverage_mcse_pct,detected_pattern,solver_route,coupled_group,diag_metric_name,diag_metric_val,median_log10_Q,max_log10_Q,median_input_ulp_shift,truth_naive_cf_acc_pct,truth_router_acc_pct,truth_router_mcse_pct,truth_hallucination_pct
+1,2,col02_binom_sparse_dirty,48,48,0,100.0,0.0,0.0,BINOMIAL_SPARSE_DIRTY_LATTICE,GATE_1A_S1_TUBE_EARLY_STOP_CF,-,median_cf_jump,123298.5,3.2041,3.6812,1073476.031,93.75,100.0,0.0,0.0
+2,3,col03_binom_sym_dirty,48,48,0,100.0,0.0,0.0,BINOMIAL_SYM_OR_COARSE_LATTICE,GATE_1B_S1_TUBE_EARLY_STOP_CF,-,median_cf_jump,439461.5,3.1761,3.7782,21903.3,100.0,100.0,0.0,0.0
+3,4,col04_normal_fine_dirty,48,48,0,100.0,0.0,0.0,NORMAL_FINE_SHARED_LATTICE_DIRTY,GATE_2_CROSS_ROW_LCM_TUBE_CF,-,median_block_lcm,120000.0,4.6021,5.0792,2941.475,33.3333,100.0,0.0,0.0
+4,5,col05_largeQ_vertical_vec,48,48,0,100.0,0.0,0.0,NORMAL_LARGE_Q_VERTICAL_VECTOR,GATE_3V_FRACTION_FREE_INTEGER_LLL,-,median_rho_LLL,0.027406,12.3386,13.3386,0.0,0.0,100.0,0.0,0.0
+5,6,col06_coupled_post_A,48,0,48,0.0,100.0,0.0,CONTINUOUS_OR_UNCOUPLED_REAL,GATE_5_SAFE_ABSTAIN,-,median_rho_LLL,0.548033,0.0,0.0,0.0,2.0833,100.0,0.0,0.0
+6,7,col07_coupled_post_B,48,0,48,0.0,100.0,0.0,CONTINUOUS_OR_UNCOUPLED_REAL,GATE_5_SAFE_ABSTAIN,-,median_rho_LLL,0.532793,0.0,0.0,0.0,2.0833,100.0,0.0,0.0
+7,8,col08_coupled_post_C,48,0,48,0.0,100.0,0.0,CONTINUOUS_OR_UNCOUPLED_REAL,GATE_5_SAFE_ABSTAIN,-,median_rho_LLL,0.50794,0.0,0.0,0.0,4.1667,100.0,0.0,0.0
+8,9,col09_coupled_post_D,48,0,48,0.0,100.0,0.0,CONTINUOUS_OR_UNCOUPLED_REAL,GATE_5_SAFE_ABSTAIN,-,median_rho_LLL,0.47939,0.0,0.0,0.0,8.3333,100.0,0.0,0.0
+9,10,col10_tfidf_transcendental,48,48,0,100.0,0.0,0.0,TRANSCENDENTAL_TFIDF_LOG_WEIGHT,GATE_4_QUOTIENT_CF_LOG_SIEVE,-,tfidf_sieve_hit_rate,1.0,2.4646,3.0892,0.0,0.0,100.0,0.0,0.0
+10,11,col11_continuous_gaussian,48,0,48,0.0,100.0,0.0,CONTINUOUS_OR_UNCOUPLED_REAL,GATE_5_SAFE_ABSTAIN,-,median_rho_LLL,1.100392,0.0,0.0,0.0,0.0,100.0,0.0,0.0

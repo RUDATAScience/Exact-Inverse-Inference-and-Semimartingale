@@ -1,0 +1,204 @@
+{
+  "tool_name": "2-Stage Blind CSV Pattern Classifier & Conditional 28-Digit Inference Auditor",
+  "created_at_epoch": 1797545919.563,
+  "audited_columns": 10,
+  "mean_certified_coverage_pct": 50.0,
+  "mean_safe_abstain_pct": 50.0,
+  "cli_usage_examples": [
+    "./blind_csv_28d_auditor/run_blind_csv_audit.sh --inspect-only your_file.csv",
+    "./blind_csv_28d_auditor/run_blind_csv_audit.sh --csv your_file.csv --cols '2'",
+    "./blind_csv_28d_auditor/run_blind_csv_audit.sh --csv your_file.csv --cols '2,4,6-9' --coupled AUTO"
+  ],
+  "artifacts": [
+    {
+      "relative_path": "awk/csv_column_extractor.awk",
+      "size_bytes": 1948,
+      "sha256": "53e02e89bb4a6089ca717bfcf7664043b8a37a96fbc9f1e30ccf716466e68b36"
+    },
+    {
+      "relative_path": "awk/csv_schema_inspector.awk",
+      "size_bytes": 3490,
+      "sha256": "1f252f3b55c548c0d10c4c72e26ce89ae983a087b80693bf09db404440652096"
+    },
+    {
+      "relative_path": "awk/exact_28d_rational_oracle.awk",
+      "size_bytes": 10425,
+      "sha256": "a0c08beedbfb9cedee40709afaa05f13c1d6bf14b09cbe237444074701a0840c"
+    },
+    {
+      "relative_path": "config/auditor_state.json",
+      "size_bytes": 349,
+      "sha256": "999872453fd1dcffb1385fc494446acd80821fe63e4e6bb4028d5fff91bba3fa"
+    },
+    {
+      "relative_path": "config/selected_columns.json",
+      "size_bytes": 1269,
+      "sha256": "bf8d1ed539ba5243d5d7c8fd571622c48dd1f2278210f43b768688d38e6f1bd1"
+    },
+    {
+      "relative_path": "gp/audit_fig01_coverage_and_denominator_horizon_png.gp",
+      "size_bytes": 1756,
+      "sha256": "77b83ef76399994057b0046336b5069227213a736b8917b54d1809a0af209e5b"
+    },
+    {
+      "relative_path": "gp/audit_fig01_coverage_and_denominator_horizon_svg.gp",
+      "size_bytes": 1780,
+      "sha256": "7edf6e1c5f88a34c60ac53dc3270a1c84eb268257f1e6cc9b0960302e82b7678"
+    },
+    {
+      "relative_path": "gp/audit_fig02_ulp_contamination_and_row_map_png.gp",
+      "size_bytes": 1899,
+      "sha256": "d916ab7d9760095469a7a4213baa8ca335b32cafef207d311e530e50eb5a6758"
+    },
+    {
+      "relative_path": "gp/audit_fig02_ulp_contamination_and_row_map_svg.gp",
+      "size_bytes": 1923,
+      "sha256": "4ca6b815a221494dbb1e42104dae06f4eff6072d1937576f0cb61d356e6a5d4f"
+    },
+    {
+      "relative_path": "gp/audit_fig03_router_gate_and_verification_png.gp",
+      "size_bytes": 1530,
+      "sha256": "abc522915ea54316dc52e75c2dc6f83f4ef39f68883561a4d146bc72731f0899"
+    },
+    {
+      "relative_path": "gp/audit_fig03_router_gate_and_verification_svg.gp",
+      "size_bytes": 1554,
+      "sha256": "5797b9e404fd3f4f11e1f11bc3e17585c57fa8f05ebad5b1bef5a1b15950a04f"
+    },
+    {
+      "relative_path": "input/demo_blind_sequences.csv",
+      "size_bytes": 12151,
+      "sha256": "4e1d018edbcb292094b6b48c263beebc48bde10cb85b3f38a8d9e21815cababa"
+    },
+    {
+      "relative_path": "input/demo_ground_truth_sealed.csv",
+      "size_bytes": 36181,
+      "sha256": "0cf2d47fb9eb9be1d60c78f1eaab817b07a2c7b64a120364dcc02889211148f4"
+    },
+    {
+      "relative_path": "output/00_csv_schema_profile.csv",
+      "size_bytes": 1118,
+      "sha256": "4148cedd731b8f32aaadebdd7b5fc918537ee930e8d73b5e77c74a1e58e9779e"
+    },
+    {
+      "relative_path": "output/00b_selected_raw_tokens.tsv",
+      "size_bytes": 12291,
+      "sha256": "381922452f98215617065ac61b391eb7974e33c0662537d6715d2c9236c495ca"
+    },
+    {
+      "relative_path": "output/00c_selected_columns_preview.csv",
+      "size_bytes": 2753,
+      "sha256": "d518fd6d3ca4ff94f0a74d7bff8f17ec1f634c3855171c216c1d2363ae5cb1bb"
+    },
+    {
+      "relative_path": "output/01_column_audit_summary.csv",
+      "size_bytes": 2032,
+      "sha256": "96ad9bdbe8cea25847fe2802086d93039ea03dabf9028cf4086fab527938a5ca"
+    },
+    {
+      "relative_path": "output/02_row_level_28digit_audit.csv",
+      "size_bytes": 117390,
+      "sha256": "6401c6c9c8ded2a3c731088c2c30ca2e58e393955494183d613123b978d8551e"
+    },
+    {
+      "relative_path": "output/03_reconstructed_28digit_wide.csv",
+      "size_bytes": 18051,
+      "sha256": "5403b31763adefab0c59373c320e50361d040d66247f77b707cf955c802c8cfe"
+    },
+    {
+      "relative_path": "output/04_gnuplot_column_metrics.csv",
+      "size_bytes": 1094,
+      "sha256": "c327626f0b947bd8a13e85f2c1b10f889c1581939a046198181e523f0f5a1265"
+    },
+    {
+      "relative_path": "output/05a_gnuplot_certified_cells.csv",
+      "size_bytes": 4742,
+      "sha256": "5123785400fa3bca1983b543b22907d1ecfc4974059dddf95701e65fd550e8b9"
+    },
+    {
+      "relative_path": "output/05b_gnuplot_abstained_cells.csv",
+      "size_bytes": 4549,
+      "sha256": "51240dbcb3a10aef53a6a951dae35c5f2d0074ea0cfb6301dde3b8cbceef4de7"
+    },
+    {
+      "relative_path": "output/06_gnuplot_gate_counts.csv",
+      "size_bytes": 491,
+      "sha256": "7c6901cd2452ad9412ba424290d8ff33a57231a23e5a1c8c672b34419307bfc5"
+    },
+    {
+      "relative_path": "plots/audit_fig01_coverage_and_denominator_horizon.png",
+      "size_bytes": 67855,
+      "sha256": "dde481c81711dc32a7ff3d04e3bbbc7b98f18684bc0e9e6e2fe45d10a75c63a4"
+    },
+    {
+      "relative_path": "plots/audit_fig01_coverage_and_denominator_horizon.svg",
+      "size_bytes": 59640,
+      "sha256": "e5b5c3c1a1581ebf238f342cf6a6d845ae95211d5c5af70e821a7ba3ce2b769b"
+    },
+    {
+      "relative_path": "plots/audit_fig02_ulp_contamination_and_row_map.png",
+      "size_bytes": 78447,
+      "sha256": "9998e79c58c7b2327b5e3839269ffaf2a3ee445cb88baa916b13b7a81295d382"
+    },
+    {
+      "relative_path": "plots/audit_fig02_ulp_contamination_and_row_map.svg",
+      "size_bytes": 109775,
+      "sha256": "8a4737dffd1e6135507764867ae49a66adb7d4c5f98b2573004bdff55ce6a07f"
+    },
+    {
+      "relative_path": "plots/audit_fig03_router_gate_and_verification.png",
+      "size_bytes": 69142,
+      "sha256": "dd730241f1e2981a24930b86baa37e5e152a00fc2aa648018ab1aa8ef6ba3bfe"
+    },
+    {
+      "relative_path": "plots/audit_fig03_router_gate_and_verification.svg",
+      "size_bytes": 55087,
+      "sha256": "e364c0ee47918513e704d1a0aae45cbd6c79d2843f8f2a71c5af0b9006c8629e"
+    },
+    {
+      "relative_path": "py/__pycache__/blind_2stage_router.cpython-313.pyc",
+      "size_bytes": 33199,
+      "sha256": "3d7aac9392b515f157a2cf0e2a91315c22db0cf6476ec5573886f09395502117"
+    },
+    {
+      "relative_path": "py/__pycache__/csv_column_selector.cpython-313.pyc",
+      "size_bytes": 8793,
+      "sha256": "027e13da844887525479cacdb344a9c89a3a22332060d807947750d38d56cc5f"
+    },
+    {
+      "relative_path": "py/__pycache__/render_audit_plots.cpython-313.pyc",
+      "size_bytes": 19880,
+      "sha256": "04788d2decf9d3e8b01bb5751d7b65bd5cc4d8c9147374621e7dba77dcd7686e"
+    },
+    {
+      "relative_path": "py/__pycache__/run_audit_pipeline.cpython-313.pyc",
+      "size_bytes": 15063,
+      "sha256": "7bd136c3d83ee999bcaff4ddb5cd1802d505f19f6bf63dfed754b1aa6c6c6b62"
+    },
+    {
+      "relative_path": "py/blind_2stage_router.py",
+      "size_bytes": 24849,
+      "sha256": "e14146ce2c732cf8ec18d50c1e84665b0500171cff5cc8d1a74ddf801aa2f96e"
+    },
+    {
+      "relative_path": "py/csv_column_selector.py",
+      "size_bytes": 5203,
+      "sha256": "82702ee51c9b6c0aef52b0034595ef3930d139b2c18549e395f484985d8214b4"
+    },
+    {
+      "relative_path": "py/render_audit_plots.py",
+      "size_bytes": 15581,
+      "sha256": "c1159c3f92c98349474992458575196debbcd35bb6f2bfe8ce7c8a2f775ada4b"
+    },
+    {
+      "relative_path": "py/run_audit_pipeline.py",
+      "size_bytes": 13716,
+      "sha256": "fa107da6e94d3940246efd0c61a4a998fe1cb72f8c78c22ba9596f5b67e9a559"
+    },
+    {
+      "relative_path": "run_blind_csv_audit.sh",
+      "size_bytes": 1906,
+      "sha256": "2c80b458d223906612d4faa7e5b3179eb40bc821b363a58fb4b5ed7e9b20f6fc"
+    }
+  ]
+}
